@@ -92,10 +92,15 @@ All changes will be automatically applied to the database. For changes that need
 ### 01.01.02
 <img width="1452" alt="Screen Shot 2024-10-15 at 2 41 55 PM" src="https://github.com/user-attachments/assets/5db08bf4-e15d-463f-a6cb-a0188fe6c6dc">
 ### 01.02.01
+
 ### 01.02.02
+
 ### 01.03.01
+
 ### 01.03.02
+
 ### 01.03.03
+
 <img width="1448" alt="Screen Shot 2024-10-15 at 2 41 41 PM" src="https://github.com/user-attachments/assets/91ab73cb-3e65-4f8f-b570-ba315de491ed">
 ### 01.04.01
 ### 01.04.02
