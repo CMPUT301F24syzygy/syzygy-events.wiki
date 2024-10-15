@@ -76,16 +76,7 @@
 
 # Activities
 
-### Model
-|Responsibilities|Collaborators|
-|--|--|
-|Knows which activity is currently selected|NavigationBar
-|Can switch to another activity|SignupActivity
-|Can pass information from one activity to another|EntrantActivity
-|Knows which activities are available to the user based on the permissions of the user|OrganizerActivity
-|Can retrieve the current geolocation of the user|AdminActivity
-||User
----
+
 ### NavigationBar
 |Responsibilities|Collaborators|
 |--|--|
