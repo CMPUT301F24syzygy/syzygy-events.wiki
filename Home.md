@@ -19,3 +19,23 @@ Here you will find all the documentation for our project Syzygy
 6. Caly Zheng (cjzheng)
 
 ## Project Overview
+
+Our team is developing a mobile application that streamlines event management and participation. The system consists three main user types which will be explained below: Entrants, Organizers, and Administrators.
+
+## Key features
+
+### For Entrants:
+- QR code scanning for event details and sign-up
+- Waiting list functionality
+- Invitation acceptance/decline for events
+- Device-based identification
+
+### For Organizers:
+- Event creation with QR code generation
+- Participant management (viewing lists, selecting participants)
+- Geolocation-based features
+- Notification system for communicating with entrants
+
+### For Administrators:
+- Content moderation (removing events, profiles, images)
+- System oversight and policy enforcement
