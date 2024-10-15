@@ -33,8 +33,6 @@ Upon filling out the fields and clicking save, the user will be directed to the 
 
 To access the admin activity, the user must be given admin privileges by modifying the database directly. Once modified, the Admin activity will appear in the activity menu.
 
-<img width="351" alt="Screen Shot 2024-10-15 at 3 12 01 PM" src="https://github.com/user-attachments/assets/a04a2cf8-9bba-4914-b5ee-c55cc1a641fa">
-
 # Navigation Bar
 
 Each activity contains multiple different tabs which can be cycled through using the navigation bar at the bottom. These tabs will give access to different features available to that user category. The different tabs can be selected by tapping on the respective icon within the navigation bar or swiping left/right on the screen (this will transfer you to next icon in that direction cycling to the other beginning/end if there are no more icons). The navigation bar is present on every view that the user can navigate to excluding the Signup page on initialization and the Create Facility page.
