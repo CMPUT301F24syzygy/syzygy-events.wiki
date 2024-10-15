@@ -40,11 +40,11 @@ Each activity contains multiple different tabs which can be cycled through using
 
 When opening the app, the database will be querried for an account with a matching device ID. If found the, user will be brought to the [Entrant User Profile](#user-profile) and be signed into that account for the duration of the app.
 
-<img width="353" alt="1 a-signup" src="https://github.com/user-attachments/assets/9f4f11d8-7a4e-402a-b5fd-3a38adea325f">
+<img width="351" alt="1 b-profiletab" src="https://github.com/user-attachments/assets/f79a1af6-f50c-434b-bb6e-67baf44ffacd">
 
 If there is no associated account, the user will be brought to a signup page. This page includes all fields to create a new account. The user cannot navigate to any other page until they have created an account. 
 
-<img width="351" alt="1 b-profiletab" src="https://github.com/user-attachments/assets/f79a1af6-f50c-434b-bb6e-67baf44ffacd">
+<img width="353" alt="1 a-signup" src="https://github.com/user-attachments/assets/9f4f11d8-7a4e-402a-b5fd-3a38adea325f">
 
 Once signed-up, the user will be directed to the [Entrant User Profile](#user-profile) where they can then navigate to other activities and tabs.
 
