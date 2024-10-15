@@ -58,7 +58,7 @@ Each activity contains multiple different tabs which can be cycled through using
 
 ## Admin
 
-|Admin navigation bar image|
+|<img width="351" alt="1 b-profiletab" src="https://github.com/user-attachments/assets/ef443c33-73b0-4346-9f67-2d415b21427d">|
 |:--:|
 |<h3>Events<h3><p>The calendar icon navigates to all defined events in the database. Each list item will navigate the user to the respective event profile which contains a way to navigate to the corresponding facility and delete either. This list is ordered alphabetically and can be filtered by text like.</p>-Image of events list and image of event profile|
 |<h3>Profiles<h3><p>The group icon navigates to all defined user profiles in the database. Each list item will navigate the user to the respective user profile which contains a method to delete the profile. This list is ordered alphabetically and can be filtered by text like.</p>- Image of list and image of profile|
