@@ -2,7 +2,9 @@
 
 <img width="351" alt="1 b-profiletab" src="https://github.com/user-attachments/assets/f79a1af6-f50c-434b-bb6e-67baf44ffacd">
 
-info info info
+upon opening app for first time on device (01.02.01) ^    [01.07.01] ^    
+
+
 
 
 
