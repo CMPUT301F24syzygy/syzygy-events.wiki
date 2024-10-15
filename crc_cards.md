@@ -1,5 +1,3 @@
-# Object-Oriented Analysis: CRC Cards
-
 ## Data Classes
 
 ### User
