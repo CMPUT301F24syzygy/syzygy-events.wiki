@@ -1,8 +1,10 @@
 <img width="353" alt="1 a-signup" src="https://github.com/user-attachments/assets/9f4f11d8-7a4e-402a-b5fd-3a38adea325f">
-(...)
 
 <img width="351" alt="1 b-profiletab" src="https://github.com/user-attachments/assets/f79a1af6-f50c-434b-bb6e-67baf44ffacd">
-(asdfghjkl)
+
+info info info
+
+
 
 <img width="351" alt="1 c-profileedit" src="https://github.com/user-attachments/assets/4262fd4c-6b39-4c7d-9038-a686cab42898">
 
@@ -28,6 +30,7 @@
 
 
 <img width="357" alt="1 n-notifica open" src="https://github.com/user-attachments/assets/79b7da78-44c9-4791-a1b3-fcf759f2da48">
-add
+
 <img width="355" alt="1 o-myevents" src="https://github.com/user-attachments/assets/430ebb2a-abdb-406b-86e2-25b160ed740a">
+
 <img width="353" alt="1 z-changeacc" src="https://github.com/user-attachments/assets/60a84ba1-1c03-4014-8aab-b18a721a8c90">
