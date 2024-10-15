@@ -1,6 +1,6 @@
 # Overview
 
-## Activities and Tabs
+## Activities
 
 Our app comprises of three different activities: Entrant, Organizer, and Admin. A user can navigate between these activities by clicking on their profile icon in the top right corner. Each activity will be given a unique icon (The user profile for Entrant, the facility profile for Organizer, and a gear for Admin), the button to access the menu will change to the active activity's icon.
 
@@ -75,7 +75,7 @@ To access the admin activity, the user must be given admin privileges by modifyi
 
 ### Back Button
 
-All views, excluding those that can be directly navigated to from the [navigation bar](#activities-and-tabs), will contain a back button in the top left corner. This button will redirect the user to the previous view that they were on before they reached the current view. The back button will not undo any changes (including removing a user from an event or deleting a profile) but it will not save any unsaved changes (including modifying a profile without hitting the save button at the bottom).
+All views, excluding those that can be directly navigated to from the [navigation bar](#activities), will contain a back button in the top left corner. This button will redirect the user to the previous view that they were on before they reached the current view. The back button will not undo any changes (including removing a user from an event or deleting a profile) but it will not save any unsaved changes (including modifying a profile without hitting the save button at the bottom).
 
 <img width="352" alt="1 g-event(facility)" src="https://github.com/user-attachments/assets/57d8ef17-2230-474b-a751-a95effb05800">
 
