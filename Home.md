@@ -1,1 +1,21 @@
-Welcome to the syzygy-events wiki!
+# Syzygy Wiki
+
+Here you will find all the documentation for our project Syzygy
+
+## Contents
+
+1. [Product Backlog] 
+2. [UI Mockups]
+3. [Storyboard Sequences]
+4. [Object-Oriented Analysis (CRC Cards)]
+
+## Team Members
+
+1. Devyn Leinweber (dleinweb)
+2. Richie Chen (yuqi27)
+3. Gareth Kmet (kmet)
+4. Kyle Chang (kchang3)
+5. Ritish Pentapalli (pentapal)
+6. Caly Zheng (cjzheng)
+
+## Project Overview
