@@ -6,8 +6,6 @@ Our app comprises of three different activities: Entrant, Organizer, and Admin. 
 
 -- Menu with all three
 
-## Menu
-
 In the presented menu, user will only see the activities that are available to them. Of default, all users can see the Entrant activity. Users can then create a facility (using the option in the menu) to get access to the Organizer activity. Additionally, users with hardcoded admin privileges will get access to the Admin activity.
 
 |Only Entrant|Only Entrant and Organizer|All Activities|
@@ -35,9 +33,9 @@ Upon filling out the fields and clicking save, the user will be directed to the 
 
 To access the admin activity, the user must be given admin privileges by modifying the database directly. Once modified, the Admin activity will appear in the activity menu.
 
--Image of menu with admin privleges
+-Image of menu with admin privileges
 
-# Tabs
+# Navigation Bar
 
 Each activity contains multiple different tabs which can be cycled through using the navigation bar at the bottom. These tabs will give access to different features available to that user category. The different tabs can be selected by tapping on the respective icon within the navigation bar or swiping left/right on the screen (this will transfer you to next icon in that direction cycling to the other beginning/end if there are no more icons). The navigation bar is present on every view that the user can navigate to excluding the Signup page on initialization.
 
@@ -75,18 +73,15 @@ If there is no associated account, the user will be brought to a signup page. Th
 
 Once signed-up, the user will be directed to the [Entrant User Profile](#user-profile) where they can then navigate to other activities and tabs.
 
-### Gaining permissions
+# Generic UI Behaviours 
 
-
-## Other
-
-### Back Button
+## Back Button
 
 All views, excluding those that can be directly navigated to from the [navigation bar](#tabs), will contain a back button in the top left corner. This button will redirect the user to the previous view that they were on before they reached the current view. The back button will not undo any changes (including removing a user from an event or deleting a profile) but it will not save any unsaved changes (including modifying a profile without hitting the save button at the bottom).
 
 <img width="352" alt="1 g-event(facility)" src="https://github.com/user-attachments/assets/57d8ef17-2230-474b-a751-a95effb05800">
 
-### Database
+## Database
 
 All changes will be automatically applied to the database. For changes that need to be saved (like profile editing or creation), the database will be updated upon save. All items (events, facilities, images, notifications, user profiles) will be updated automatically when the database is modified and all changes will be reflected on the app immediately; all lists of items will automatically reflect the changes too. In the case of overlapping modifications (e.g. a user open the Edit Profile tab, the profile is then changed in the database, then the user saves their changes on the tab), the modification which occurs last will be taken.
 
