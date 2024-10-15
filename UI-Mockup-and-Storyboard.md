@@ -56,7 +56,7 @@ Each activity contains multiple different tabs which can be cycled through using
 
 |<img width="351" alt="1 b-profiletab" src="https://github.com/user-attachments/assets/ef443c33-73b0-4346-9f67-2d415b21427d">|
 |:--:|
-|<h3>Events<h3><p>The calendar icon navigates to all defined events in the database. Each list item will navigate the user to the respective event profile which contains a way to navigate to the corresponding facility and delete either. This list is ordered alphabetically and can be filtered by text like.</p>-Image of events list and image of event profile|
+|<h3>Events<h3><p>The calendar icon navigates to all defined events in the database. Each list item will navigate the user to the respective event profile which contains a way to navigate to the corresponding facility and delete either. This list is ordered alphabetically and can be filtered by text like.</p><img width="353" alt="Screen Shot 2024-10-15 at 3 28 53 PM" src="https://github.com/user-attachments/assets/e492b97b-9a85-45f7-b9bf-3a07ab231202"><img width="352" alt="Screen Shot 2024-10-15 at 3 33 42 PM" src="https://github.com/user-attachments/assets/1019a810-38f4-4c42-a9f9-9b5c23849774"><img width="351" alt="Screen Shot 2024-10-15 at 3 33 51 PM" src="https://github.com/user-attachments/assets/e665417d-7be7-4777-8a44-d441cbe1b1c2"><img width="352" alt="Screen Shot 2024-10-15 at 3 28 32 PM" src="https://github.com/user-attachments/assets/75fb2619-e5be-499e-8488-1fda4e01c0ca">|
 |<h3>Profiles<h3><p>The group icon navigates to all defined user profiles in the database. Each list item will navigate the user to the respective user profile which contains a method to delete the profile. This list is ordered alphabetically and can be filtered by text like.</p><img width="352" alt="Screen Shot 2024-10-15 at 3 25 26 PM" src="https://github.com/user-attachments/assets/27432e1b-f8e3-49f7-8030-be2d816b4bc9"><img width="350" alt="Screen Shot 2024-10-15 at 3 25 43 PM" src="https://github.com/user-attachments/assets/fc4abd6d-2939-4f7f-af83-7f500485d205">|
 |<h3>Images<h3><p>The photo icon navigates to all defined images in the database. This list contains all profile icons for users and facilities along with all poster images for events. Each list item will display the location of the image (the user/facility/event icon and name) and on tap will display the image and a button to delete the image. This list is ordered alphabetically and can be filtered by text like.</p><img width="350" alt="Screen Shot 2024-10-15 at 3 14 41 PM" src="https://github.com/user-attachments/assets/9dfe4d10-caa4-4303-8a39-debb556fde16"><img width="349" alt="Screen Shot 2024-10-15 at 3 15 38 PM" src="https://github.com/user-attachments/assets/052b1f92-9a70-4699-b607-7657edbb50f8">|
 
@@ -197,15 +197,6 @@ All changes will be automatically applied to the database. For changes that need
 <img width="1469" alt="Screen Shot 2024-10-15 at 2 58 34 PM" src="https://github.com/user-attachments/assets/98504fe9-4b13-414d-97cd-dd354b5858db">
 
 ## Admin
-
-
-<img width="352" alt="Screen Shot 2024-10-15 at 3 28 32 PM" src="https://github.com/user-attachments/assets/75fb2619-e5be-499e-8488-1fda4e01c0ca">
-<img width="353" alt="Screen Shot 2024-10-15 at 3 28 53 PM" src="https://github.com/user-attachments/assets/e492b97b-9a85-45f7-b9bf-3a07ab231202">
-<img width="352" alt="Screen Shot 2024-10-15 at 3 33 42 PM" src="https://github.com/user-attachments/assets/1019a810-38f4-4c42-a9f9-9b5c23849774">
-<img width="351" alt="Screen Shot 2024-10-15 at 3 33 51 PM" src="https://github.com/user-attachments/assets/e665417d-7be7-4777-8a44-d441cbe1b1c2">
-
-
-
 
 ### 03.01.01
 
