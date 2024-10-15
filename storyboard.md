@@ -29,7 +29,7 @@ Each activity contains multiple different tabs which can be cycled through using
 |<h4>Facility Events</h4><p>The calendar icon navigates to the facility's events. This list displays all events that were created under this facility. Each list item will navigate the user to the respective event profile which contains all associated users and buttons to invite/remove/notify users. This list is ordered alphabetically and can be filtered by text like.</p><img width="357" alt="e" src="https://github.com/user-attachments/assets/114fba0b-b566-4e52-b06f-a1db7fe28362"><img width="352" alt="f" src="https://github.com/user-attachments/assets/1efe8112-0e3e-438f-8d7c-b18345956a4a"><img width="354" alt="g" src="https://github.com/user-attachments/assets/27b8606f-8b45-4f97-9833-956b905deedf">|
 |<h4>Create Event</h4><p>The plus icon to the Create Event tab. This allows the user to create a new event under the facility</p><img width="358" alt="y" src="https://github.com/user-attachments/assets/cf23b70f-9540-428b-bd1d-3e21a238cdba">|
 
-|Admin
+|<h4>Admin</h4>|
 |:--:|
 |Admin navigation bar image|
 |<h4>Events<h4><p>The calendar icon navigates to all defined events in the database. Each list item will navigate the user to the respective event profile which contains a way to navigate to the corresponding facility and delete either. This list is ordered alphabetically and can be filtered by text like.</p>-Image of events list and image of event profile|
