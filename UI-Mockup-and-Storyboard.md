@@ -196,7 +196,15 @@ All changes will be automatically applied to the database. For changes that need
 
 <img width="1469" alt="Screen Shot 2024-10-15 at 2 58 34 PM" src="https://github.com/user-attachments/assets/98504fe9-4b13-414d-97cd-dd354b5858db">
 
+
 ## Admin
+
+<img width="1442" alt="Screen Shot 2024-10-15 at 3 52 08 PM" src="https://github.com/user-attachments/assets/56e26163-a418-47cc-a3fc-3e5748b5ed5a">
+<img width="1442" alt="Screen Shot 2024-10-15 at 3 51 53 PM" src="https://github.com/user-attachments/assets/8f99a4f3-1994-4f94-92a4-e1b7ff673b59">
+<img width="1442" alt="Screen Shot 2024-10-15 at 3 51 46 PM" src="https://github.com/user-attachments/assets/37c7a724-d1f4-4017-86c8-776a27f1185b">
+<img width="1458" alt="Screen Shot 2024-10-15 at 3 51 38 PM" src="https://github.com/user-attachments/assets/5fb56202-1d3b-4dbf-af24-4e139a0e9af7">
+
+
 
 ### 03.01.01
 
