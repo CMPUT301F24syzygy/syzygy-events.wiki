@@ -39,29 +39,32 @@ To access the admin activity, the user must be given admin privileges by modifyi
 
 Each activity contains multiple different tabs which can be cycled through using the navigation bar at the bottom. These tabs will give access to different features available to that user category. The different tabs can be selected by tapping on the respective icon within the navigation bar or swiping left/right on the screen (this will transfer you to next icon in that direction cycling to the other beginning/end if there are no more icons). The navigation bar is present on every view that the user can navigate to excluding the Signup page on initialization.
 
-|<h3>Entrant</h3>|
-|:--:|
+## Entrant
+
 |<img width="353" alt="1 a-signup" src="https://github.com/user-attachments/assets/d36959e4-68ff-48ce-a7a3-f0ad94c13b5c">|
-|<h4>User Profile</h4><p>The user icon navigates to the user profile. Alongside the user's contact information and profile picture, this tab contains the ability for the user to edit their profile and profile image</p><img width="351" alt="1 b-profiletab" src="https://github.com/user-attachments/assets/f79a1af6-f50c-434b-bb6e-67baf44ffacd">|
-|<h4>My Events</h4><p>The calendar icon navigates to the user's current events. This list displays all events that to which the user is enrolled, invited, or on the waitlist. Each list item will navigate the user to the respective event profile. This list is ordered alphabetically and can be filtered by text like.</p><img width="355" alt="1 o-myevents" src="https://github.com/user-attachments/assets/430ebb2a-abdb-406b-86e2-25b160ed740a"><img width="350" alt="1 j-eventwaitlist" src="https://github.com/user-attachments/assets/a9fb2000-230e-46a4-bd60-21e2bf1655af">|
-|<h4>Camera</h4><p>The square icon navigates to a camera which can be used to scan QR codes. Upon scanning a QR, the user is directed to the event profile</p><img width="352" alt="1 d-qrtab" src="https://github.com/user-attachments/assets/f4e088ed-ae91-4c3f-b8c7-0feab9cf1523"><img width="353" alt="1 e-event" src="https://github.com/user-attachments/assets/a0aa4858-5a5a-4ed3-b285-168d392f8d8e">|
-|<h4>Notifications</h4><p>The mail icon navigates to a list of all notifications sent to the user's account. Each notification is identified by the profile image of who or what sent the message, the date the message was sent, and the text on the message. The list will be ordered by sent time with each list item navigating to a full view of the notification on tap.</p><img width="353" alt="1 m-notifications" src="https://github.com/user-attachments/assets/38a3b732-a770-4504-b748-14300c6bf442"><img width="357" alt="1 n-notifica open" src="https://github.com/user-attachments/assets/79b7da78-44c9-4791-a1b3-fcf759f2da48">|
+|:--:|
+|<h3>User Profile</h3><p>The user icon navigates to the user profile. Alongside the user's contact information and profile picture, this tab contains the ability for the user to edit their profile and profile image</p><img width="351" alt="1 b-profiletab" src="https://github.com/user-attachments/assets/f79a1af6-f50c-434b-bb6e-67baf44ffacd">|
+|<h3>My Events</h3><p>The calendar icon navigates to the user's current events. This list displays all events that to which the user is enrolled, invited, or on the waitlist. Each list item will navigate the user to the respective event profile. This list is ordered alphabetically and can be filtered by text like.</p><img width="355" alt="1 o-myevents" src="https://github.com/user-attachments/assets/430ebb2a-abdb-406b-86e2-25b160ed740a"><img width="350" alt="1 j-eventwaitlist" src="https://github.com/user-attachments/assets/a9fb2000-230e-46a4-bd60-21e2bf1655af">|
+|<h3>Camera</h3><p>The square icon navigates to a camera which can be used to scan QR codes. Upon scanning a QR, the user is directed to the event profile</p><img width="352" alt="1 d-qrtab" src="https://github.com/user-attachments/assets/f4e088ed-ae91-4c3f-b8c7-0feab9cf1523"><img width="353" alt="1 e-event" src="https://github.com/user-attachments/assets/a0aa4858-5a5a-4ed3-b285-168d392f8d8e">|
+|<h3>Notifications</h3><p>The mail icon navigates to a list of all notifications sent to the user's account. Each notification is identified by the profile image of who or what sent the message, the date the message was sent, and the text on the message. The list will be ordered by sent time with each list item navigating to a full view of the notification on tap.</p><img width="353" alt="1 m-notifications" src="https://github.com/user-attachments/assets/38a3b732-a770-4504-b748-14300c6bf442"><img width="357" alt="1 n-notifica open" src="https://github.com/user-attachments/assets/79b7da78-44c9-4791-a1b3-fcf759f2da48">|
 
 |<h3>Organizer</h3>|
 |:--:|
 |<img width="353" alt="1 a-signup" src="https://github.com/user-attachments/assets/0bc16575-5fa2-495d-88d1-4da32391a6f7">|
-|<h4>Facility Profile</h4><p>The user icon navigates to the Facility Profile. Alongside the facility's location and information, this tab contains the ability for the user to edit the profile and profile image</p><img width="349" alt="b" src="https://github.com/user-attachments/assets/57e93e7b-8c31-4d15-be7e-d18b07adb181"><img width="348" alt="d" src="https://github.com/user-attachments/assets/95bdd825-37bf-47ba-9b5c-65949b2a23c6">|
-|<h4>Facility Events</h4><p>The calendar icon navigates to the facility's events. This list displays all events that were created under this facility. Each list item will navigate the user to the respective event profile which contains all associated users and buttons to invite/remove/notify users. This list is ordered alphabetically and can be filtered by text like.</p><img width="357" alt="e" src="https://github.com/user-attachments/assets/114fba0b-b566-4e52-b06f-a1db7fe28362"><img width="352" alt="f" src="https://github.com/user-attachments/assets/1efe8112-0e3e-438f-8d7c-b18345956a4a"><img width="354" alt="g" src="https://github.com/user-attachments/assets/27b8606f-8b45-4f97-9833-956b905deedf">|
-|<h4>Create Event</h4><p>The plus icon to the Create Event tab. This allows the user to create a new event under the facility</p><img width="358" alt="y" src="https://github.com/user-attachments/assets/cf23b70f-9540-428b-bd1d-3e21a238cdba">|
+|<h3>Facility Profile</h3><p>The user icon navigates to the Facility Profile. Alongside the facility's location and information, this tab contains the ability for the user to edit the profile and profile image</p><img width="349" alt="b" src="https://github.com/user-attachments/assets/57e93e7b-8c31-4d15-be7e-d18b07adb181"><img width="348" alt="d" src="https://github.com/user-attachments/assets/95bdd825-37bf-47ba-9b5c-65949b2a23c6">|
+|<h3>Facility Events</h3><p>The calendar icon navigates to the facility's events. This list displays all events that were created under this facility. Each list item will navigate the user to the respective event profile which contains all associated users and buttons to invite/remove/notify users. This list is ordered alphabetically and can be filtered by text like.</p><img width="357" alt="e" src="https://github.com/user-attachments/assets/114fba0b-b566-4e52-b06f-a1db7fe28362"><img width="352" alt="f" src="https://github.com/user-attachments/assets/1efe8112-0e3e-438f-8d7c-b18345956a4a"><img width="354" alt="g" src="https://github.com/user-attachments/assets/27b8606f-8b45-4f97-9833-956b905deedf">|
+|<h3>Create Event</h3><p>The plus icon to the Create Event tab. This allows the user to create a new event under the facility</p><img width="358" alt="y" src="https://github.com/user-attachments/assets/cf23b70f-9540-428b-bd1d-3e21a238cdba">|
 
 |<h3>Admin</h3>|
 |:--:|
 |Admin navigation bar image|
-|<h4>Events<h4><p>The calendar icon navigates to all defined events in the database. Each list item will navigate the user to the respective event profile which contains a way to navigate to the corresponding facility and delete either. This list is ordered alphabetically and can be filtered by text like.</p>-Image of events list and image of event profile|
-|<h4>Profiles<h4><p>The group icon navigates to all defined user profiles in the database. Each list item will navigate the user to the respective user profile which contains a method to delete the profile. This list is ordered alphabetically and can be filtered by text like.</p>- Image of list and image of profile|
-|<h4>Images<h4><p>The photo icon navigates to all defined images in the database. This list contains all profile icons for users and facilities along with all poster images for events. Each list item will display the location of the image (the user/facility/event icon and name) and on tap will display the image and a button to delete the image. This list is ordered alphabetically and can be filtered by text like.</p>Image of list and image of delete|
+|<h3>Events<h3><p>The calendar icon navigates to all defined events in the database. Each list item will navigate the user to the respective event profile which contains a way to navigate to the corresponding facility and delete either. This list is ordered alphabetically and can be filtered by text like.</p>-Image of events list and image of event profile|
+|<h3>Profiles<h3><p>The group icon navigates to all defined user profiles in the database. Each list item will navigate the user to the respective user profile which contains a method to delete the profile. This list is ordered alphabetically and can be filtered by text like.</p>- Image of list and image of profile|
+|<h3>Images<h3><p>The photo icon navigates to all defined images in the database. This list contains all profile icons for users and facilities along with all poster images for events. Each list item will display the location of the image (the user/facility/event icon and name) and on tap will display the image and a button to delete the image. This list is ordered alphabetically and can be filtered by text like.</p>Image of list and image of delete|
 
-### Opening the App
+# Generic UI Behaviours 
+
+## Opening the App
 
 When opening the app, the database will be querried for an account with a matching device ID. If found the, user will be brought to the [Entrant User Profile](#user-profile) and be signed into that account for the duration of the app.
 
@@ -72,8 +75,6 @@ If there is no associated account, the user will be brought to a signup page. Th
 <img width="353" alt="1 a-signup" src="https://github.com/user-attachments/assets/9f4f11d8-7a4e-402a-b5fd-3a38adea325f">
 
 Once signed-up, the user will be directed to the [Entrant User Profile](#user-profile) where they can then navigate to other activities and tabs.
-
-# Generic UI Behaviours 
 
 ## Back Button
 
