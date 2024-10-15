@@ -1,4 +1,4 @@
-## Data Classes
+# Data Classes
 
 ### User
 |Responsibilities|Collaborators|
