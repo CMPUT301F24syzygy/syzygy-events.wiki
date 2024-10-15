@@ -1,4 +1,4 @@
-## Data Classes
+# Data Classes
 
 ### User
 |Responsibilities|Collaborators|
@@ -74,7 +74,7 @@
 |Handles validation of information for a facility/user/event|EventProfileEdit
 ||EventProfile
 
-## Activities
+# Activities
 
 ### Model
 |Responsibilities|Collaborators|
@@ -146,7 +146,7 @@
 |Can switch between fragments|ImageBrowse
 ||NavigationBar
 
-## Fragments
+# Fragments
 
 ### UserProfile
 |Responsibilities|Collaborators|
