@@ -115,11 +115,6 @@ All changes will be automatically applied to the database. For changes that need
 ### 01.08.01
 <img width="1450" alt="Screen Shot 2024-10-15 at 2 39 49 PM" src="https://github.com/user-attachments/assets/2c01e7df-3754-4294-b3df-00ed3edc9b49">
 
-
-
-
-
-
-
 ## Organization
-## Entrant
+
+## Admin
