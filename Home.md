@@ -22,20 +22,36 @@ Here you will find all the documentation for our project Syzygy
 
 Our team is developing a mobile application that streamlines event management and participation. The system consists three main user types which will be explained below: Entrants, Organizers, and Administrators.
 
-## Key features
+## Key Components and Features
 
-### For Entrants:
+### User Management
+
+#### For Entrants:
 - QR code scanning for event details and sign-up
 - Waiting list functionality
 - Invitation acceptance/decline for events
 - Device-based identification
 
-### For Organizers:
+#### For Organizers:
 - Event creation with QR code generation
 - Participant management (viewing lists, selecting participants)
 - Geolocation-based features
 - Notification system for communicating with entrants
 
-### For Administrators:
+#### For Administrators:
 - Content moderation (removing events, profiles, images)
 - System oversight and policy enforcement
+
+### Event Management
+- Events are central entities with QR codes, waitlists, and detailed information 
+- Waiting lists manage event capacity and entrant additions/removals
+
+### Facility Management
+- Facilities have profiles managed by organizers that contain information for events 
+
+### Core Systems
+- Notification System: For communication between all user types and event updates
+- Lottery System: For fair entrant selection and reselection
+- QR Code System: For event registration and information dissemination
+- Profile System: For user data management
+- Database System: For storing and retrieving all application data
