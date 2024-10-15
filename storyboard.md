@@ -36,3 +36,42 @@ open app for first time on device (01.02.01) ^          (01.07.01) ^
 <img width="355" alt="1 o-myevents" src="https://github.com/user-attachments/assets/430ebb2a-abdb-406b-86e2-25b160ed740a">
 
 <img width="353" alt="1 z-changeacc" src="https://github.com/user-attachments/assets/60a84ba1-1c03-4014-8aab-b18a721a8c90">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="350" alt="a" src="https://github.com/user-attachments/assets/7e41d418-269b-4ab3-9824-226a565ccb44">
+<img width="349" alt="b" src="https://github.com/user-attachments/assets/57e93e7b-8c31-4d15-be7e-d18b07adb181">
+<img width="350" alt="c" src="https://github.com/user-attachments/assets/8b9625a7-2689-4613-a350-7bc14b880add">
+
+<img width="348" alt="d" src="https://github.com/user-attachments/assets/95bdd825-37bf-47ba-9b5c-65949b2a23c6">
+<img width="357" alt="e" src="https://github.com/user-attachments/assets/114fba0b-b566-4e52-b06f-a1db7fe28362">
+<img width="352" alt="f" src="https://github.com/user-attachments/assets/1efe8112-0e3e-438f-8d7c-b18345956a4a">
+<img width="354" alt="g" src="https://github.com/user-attachments/assets/27b8606f-8b45-4f97-9833-956b905deedf">
+<img width="352" alt="h" src="https://github.com/user-attachments/assets/142ce4b2-f425-4e72-ac32-240b930dcaa6">
+<img width="355" alt="i" src="https://github.com/user-attachments/assets/2bd6c536-5138-48b6-b136-3a6ee4c870da">
+<img width="354" alt="j" src="https://github.com/user-attachments/assets/d2ae020f-2669-4181-b399-c7c6e1a92af6">
+<img width="358" alt="y" src="https://github.com/user-attachments/assets/cf23b70f-9540-428b-bd1d-3e21a238cdba">
+
+
+
+
+
+
