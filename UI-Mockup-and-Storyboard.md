@@ -6,15 +6,40 @@ Our app comprises of three different activities: Entrant, Organizer, and Admin. 
 
 -- Menu with all three
 
+## Menu
+
 In the presented menu, user will only see the activities that are available to them. Of default, all users can see the Entrant activity. Users can then create a facility (using the option in the menu) to get access to the Organizer activity. Additionally, users with hardcoded admin privileges will get access to the Admin activity.
 
 |Only Entrant|Only Entrant and Organizer|All Activities|
 |--|--|--|
 |<img width="353" alt="1 z-changeacc" src="https://github.com/user-attachments/assets/60a84ba1-1c03-4014-8aab-b18a721a8c90">|<img width="350" alt="c" src="https://github.com/user-attachments/assets/8b9625a7-2689-4613-a350-7bc14b880add">|-- PUT menu with three here|
 
-## Tabs
+## Gaining Permissions
 
-Each activity contains multiple different tabs which can be cycled through using the navigation bar at the bottom. These tabs will give access to different features available to that user category. The different tabs can be selected by tapping on the respective icon within the navigation bar or swiping left/right on the screen (this will transfer you to next icon in that direction cycling to the other begining/end if there are no more icons)
+### Entrant
+
+To access the entrant activity, the user just needs to create an account. Any user with an account will have access to each tab within the Entrant activity under the users name.
+
+### Organization
+
+To access the organization activity, the user must create a facility. To do this the user must click on their profile in the top right and then click on `Add Facility`. This will direct the user to the Create Facility tab.
+
+<img width="353" alt="1 z-changeacc" src="https://github.com/user-attachments/assets/60a84ba1-1c03-4014-8aab-b18a721a8c90">
+<img width="350" alt="a" src="https://github.com/user-attachments/assets/7e41d418-269b-4ab3-9824-226a565ccb44">
+
+Upon filling out the fields and clicking save, the user will be directed to the [Organization Facility Profile](#facility-profile). Their activity menu will then have the organization activity available under the facility's name.
+
+<img width="350" alt="c" src="https://github.com/user-attachments/assets/8b9625a7-2689-4613-a350-7bc14b880add">
+
+### Admin
+
+To access the admin activity, the user must be given admin privileges by modifying the database directly. Once modified, the Admin activity will appear in the activity menu.
+
+-Image of menu with admin privleges
+
+# Tabs
+
+Each activity contains multiple different tabs which can be cycled through using the navigation bar at the bottom. These tabs will give access to different features available to that user category. The different tabs can be selected by tapping on the respective icon within the navigation bar or swiping left/right on the screen (this will transfer you to next icon in that direction cycling to the other beginning/end if there are no more icons). The navigation bar is present on every view that the user can navigate to excluding the Signup page on initialization.
 
 |<h3>Entrant</h3>|
 |:--:|
@@ -52,32 +77,12 @@ Once signed-up, the user will be directed to the [Entrant User Profile](#user-pr
 
 ### Gaining permissions
 
-#### Entrant
-
-To access the entrant activity, the user just needs to create an account. Any user with an account will have access to each tab within the Entrant activity under the users name.
-
-#### Organization
-
-To access the organization activity, the user must create a facility. To do this the user must click on their profile in the top right and then click on `Add Facility`. This will direct the user to the Create Facility tab.
-
-<img width="353" alt="1 z-changeacc" src="https://github.com/user-attachments/assets/60a84ba1-1c03-4014-8aab-b18a721a8c90">
-<img width="350" alt="a" src="https://github.com/user-attachments/assets/7e41d418-269b-4ab3-9824-226a565ccb44">
-
-Upon filling out the fields and clicking save, the user will be directed to the [Organization Facility Profile](#facility-profile). Their activity menu will then have the organization activity available under the facility's name.
-
-<img width="350" alt="c" src="https://github.com/user-attachments/assets/8b9625a7-2689-4613-a350-7bc14b880add">
-
-#### Admin
-
-To access the admin activity, the user must be given admin privileges by modifying the database directly. Once modified, the Admin activity will appear in the activity menu.
-
--Image of menu with admin privleges
 
 ## Other
 
 ### Back Button
 
-All views, excluding those that can be directly navigated to from the [navigation bar](#activities), will contain a back button in the top left corner. This button will redirect the user to the previous view that they were on before they reached the current view. The back button will not undo any changes (including removing a user from an event or deleting a profile) but it will not save any unsaved changes (including modifying a profile without hitting the save button at the bottom).
+All views, excluding those that can be directly navigated to from the [navigation bar](#tabs), will contain a back button in the top left corner. This button will redirect the user to the previous view that they were on before they reached the current view. The back button will not undo any changes (including removing a user from an event or deleting a profile) but it will not save any unsaved changes (including modifying a profile without hitting the save button at the bottom).
 
 <img width="352" alt="1 g-event(facility)" src="https://github.com/user-attachments/assets/57d8ef17-2230-474b-a751-a95effb05800">
 
