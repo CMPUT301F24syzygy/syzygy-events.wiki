@@ -1,6 +1,6 @@
-# Overview
+# Activities
 
-## Activities
+## Overview
 
 Our app comprises of three different activities: Entrant, Organizer, and Admin. A user can navigate between these activities by clicking on their profile icon in the top right corner. Each activity will be given a unique icon (The user profile for Entrant, the facility profile for Organizer, and a gear for Admin), the button to access the menu will change to the active activity's icon.
 
@@ -11,6 +11,8 @@ In the presented menu, user will only see the activities that are available to t
 |Only Entrant|Only Entrant and Organizer|All Activities|
 |--|--|--|
 |<img width="353" alt="1 z-changeacc" src="https://github.com/user-attachments/assets/60a84ba1-1c03-4014-8aab-b18a721a8c90">|<img width="350" alt="c" src="https://github.com/user-attachments/assets/8b9625a7-2689-4613-a350-7bc14b880add">|-- PUT menu with three here|
+
+## Tabs
 
 Each activity contains multiple different tabs which can be cycled through using the navigation bar at the bottom. These tabs will give access to different features available to that user category. The different tabs can be selected by tapping on the respective icon within the navigation bar or swiping left/right on the screen (this will transfer you to next icon in that direction cycling to the other begining/end if there are no more icons)
 
