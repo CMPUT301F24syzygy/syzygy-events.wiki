@@ -87,10 +87,15 @@ All views, excluding those that can be directly navigated to from the [navigatio
 All changes will be automatically applied to the database. For changes that need to be saved (like profile editing or creation), the database will be updated upon save. All items (events, facilities, images, notifications, user profiles) will be updated automatically when the database is modified and all changes will be reflected on the app immediately; all lists of items will automatically reflect the changes too. In the case of overlapping modifications (e.g. a user open the Edit Profile tab, the profile is then changed in the database, then the user saves their changes on the tab), the modification which occurs last will be taken.
 
 # User Stories
+
 ## User
+
 ### 01.01.01
+
 ### 01.01.02
+
 <img width="1452" alt="Screen Shot 2024-10-15 at 2 41 55 PM" src="https://github.com/user-attachments/assets/5db08bf4-e15d-463f-a6cb-a0188fe6c6dc">
+
 ### 01.02.01
 
 ### 01.02.02
@@ -102,22 +107,39 @@ All changes will be automatically applied to the database. For changes that need
 ### 01.03.03
 
 <img width="1448" alt="Screen Shot 2024-10-15 at 2 41 41 PM" src="https://github.com/user-attachments/assets/91ab73cb-3e65-4f8f-b570-ba315de491ed">
+
 ### 01.04.01
+
 ### 01.04.02
+
 <img width="1449" alt="Screen Shot 2024-10-15 at 2 41 32 PM" src="https://github.com/user-attachments/assets/92666d97-9076-4058-a841-f0f4dc3e35cf">
+
 ### 01.04.03
+
 <img width="1452" alt="Screen Shot 2024-10-15 at 2 41 17 PM" src="https://github.com/user-attachments/assets/85eeff63-79ba-4eeb-b5f5-5b5cab47dd28">
+
 ### 01.05.01
+
 <img width="1447" alt="Screen Shot 2024-10-15 at 2 40 58 PM" src="https://github.com/user-attachments/assets/bf64149f-2d8e-42b6-94c3-caa21063211e">
+
 ### 01.05.02
+
 ### 01.05.03
+
 <img width="1450" alt="Screen Shot 2024-10-15 at 2 40 38 PM" src="https://github.com/user-attachments/assets/1b1dc046-97ae-4e7a-89c9-0c409c6dccbf">
+
 ### 01.06.01
+
 ### 01.06.02
+
 <img width="1460" alt="Screen Shot 2024-10-15 at 2 40 23 PM" src="https://github.com/user-attachments/assets/c42b015e-ae4c-4aba-bbc2-eea0c4df8a4c">
+
 ### 01.07.01
+
 <img width="1443" alt="Screen Shot 2024-10-15 at 2 40 11 PM" src="https://github.com/user-attachments/assets/6e6fa4c5-dd1e-49af-a5ee-08d7d8ed3ed2">
+
 ### 01.08.01
+
 <img width="1450" alt="Screen Shot 2024-10-15 at 2 39 49 PM" src="https://github.com/user-attachments/assets/2c01e7df-3754-4294-b3df-00ed3edc9b49">
 
 ## Organization
