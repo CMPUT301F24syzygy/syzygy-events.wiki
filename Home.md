@@ -6,7 +6,7 @@ Here you will find all the documentation for our project Syzygy
 
 1. [Product Backlog] 
 2. [UI Mockups]
-3. [Storyboard Sequences]
+3. [[Storyboard Sequences]](https://github.com/CMPUT301F24syzygy/syzygy-events/wiki/storyboard)
 4. [Object-Oriented Analysis (CRC Cards)]
 
 ## Team Members
