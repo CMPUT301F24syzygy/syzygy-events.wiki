@@ -47,10 +47,3 @@ Our team is developing a mobile application that streamlines event management an
 
 ### Facility Management
 - Facilities have profiles managed by organizers that contain information for events 
-
-### Core Systems
-- Notification System: For communication between all user types and event updates
-- Lottery System: For fair entrant selection and reselection
-- QR Code System: For event registration and information dissemination
-- Profile System: For user data management
-- Database System: For storing and retrieving all application data
