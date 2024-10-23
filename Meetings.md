@@ -6,7 +6,7 @@ Discussed feedback over project 2.
 Assigned tasks for upcoming week
 - Gareth to work on backend (database) for half way point
 - Devyn to work on frontend (ui) for half way point
-- - Gareth and Devyn will work together to combine once finished
+  - Gareth and Devyn will work together to combine once finished
 - Gareth update CRC cards
 - Devyn to update Mockup
 - Richie to do UML once Gareth and Devyn complete with CRC
