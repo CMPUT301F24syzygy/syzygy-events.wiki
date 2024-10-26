@@ -1,78 +1,142 @@
 # Data Classes
 
+### Database
+
+|Responsibilities|Collaborators|
+|--|--|
+|Contains an active connection to the Firebase database|[DatabaseInstance](#databaseinstance)
+|Updates the corresponding database instance when the database is updated|
+|Updates the database upon changes in database instances|
+|Creates new instances of database instances|
+|Deleted database instances|
+|Can load and unload instances|
+|Knows which instances have been loaded for the app|
+|Can fetch all loaded instances of the app|
+|Handles errors within database instances and queries|
+
+---
+
+### DatabaseInstance
+
+|Responsibilities|Collaborators|
+|--|--|
+|Super class of all storage classes|[Database](#database)
+|Knows its properties|[User](#user)
+|Knows which properties are editable and nullable|[Event](#event)
+|Can edit its properties|[Facility](#facility)
+|Knows if the property should cascade delete|[EventAssociation](#eventassociation)
+|Notifies the database upon modifications|[Image](#image)
+|Receives modifications from the database|[Notification](#notification)
+|Alerts listeners of modifications|
+|Handles validation of properties|
+|Can be initialized|
+|Can be deleted|
+|Can auto delete if a property's instance is deleted|
+|Can delete property instances upon deletion|
+
+---
+
+### DatabaseQuery
+
+|Responsibilities|Collaborators|
+|--|--|
+|Queries the database for a collection of instances based on a given query|[Database](#database)
+|Can apply pagination to results|[DatabaseInstance](#databaseinstance)
+|Knows if its on the first/last page|
+|Knows if updates or deletions have occured|
+|Can refresh data|
+
+---
+
+### DatabaseInfLoadQuery
+
+|Responsibilities|Collaborators|
+|--|--|
+|Queries the database for a collection of instances|[DatabaseQuery](#databasequery)
+|Can apply pagination to results, adding next page to previous results|[DatabaseInstance](#databaseinstance)
+|Knows if there is more data to load|
+|Know if updates or deletions have occurred|
+|Can refresh data|
+
+---
+
 ### User
 |Responsibilities|Collaborators|
 |--|--|
-|Knows its device|Image
-|Knows its profile information|Facility
-|Knows its profile image|Event
-|Knows its facility / if it has a facility|Notification
-|Knows all events that its signed-up / on the waitlist for|DatabaseHandler
-|Knows all notifications that have been sent to it|
+|Can retrieve its property values|[DatabaseInstance](#databaseinstance)
+|Can edit its editable property values|[Facility](#facility)
+|Knows its device ID|[Image](#image)
 |Knows if it has admin privileges|
-|Can edit and change its profile information and image|
-|Can receive a notification|
-|Can be deleted and must delete its facility|
+|Can be deleted and deletes all its notifications and associations, its image, and its facility|
+
 ---
+
 ### Facility
 |Responsibilities|Collaborators|
 |--|--|
-|Knows its profile information|Image
-|Knows its profile image|Event
-|Knows the events that it has created|User
-|Knows the user that its created it|DatabaseHandler
-|Can edit its profile information and image|
-|Can create a new event|
-|Can be deleted and must delete events|
+|Can retrieve its property values|[DatabaseInstance](#databaseinstance)
+|Can edit its editable property values|[User](#user)
+|Knows its organizer|[Image](#image)
+|Can be deleted and deletes all its events|
+
 ---
-### Event
-|Responsibilities|Collaborators|
-|--|--|
-|Knows its profile information|Image
-|Knows its poster image|Facility
-|Knows the facility its created under|User
-|Handles the users that are attached to the event|DatabaseHandler
-|Knows the statuses of each user attached to the event|Notification
-|Knows where each user signed-into the event from|
-|Can retrieve a filled list of attached users based on status|
-|Can send a custom notification to users based on status|
-|Can send an automatic notification to specific users|
-|Knows the maximum amount of users for the event|
-|Can fill empty spots with a random selection of users from the waitlist and automatically notifies attached users of the results|
-|Creates the QR code and handles its hashed data|
-|Can edit the poster and profile information|
-|Can be deleted|
----
+
 ### Notification
+
 |Responsibilities|Collaborators|
 |--|--|
-|Knows who sent and who received the notification|User
-|Knows if the notification has been read|DatabaseHandler
-|Knows the subject and body of the notification|Event
+|Can retrieve its property values|[DatabaseInstance](#databaseinstance)
+|Knows who sent and who received the notification|[User](#user)
+|Knows if the notification has been read|[Event](#event)
+|Knows the subject and body of the notification|
 |Knows the event associated with the notification|
+|Can be deleted|
+
 ---
+
 ### Image
 |Responsibilities|Collaborators|
 |--|--|
-|Knows which data object contains the image|Event
-|Knows the url to the image|Facility
-|Can retrieve the image as xml objects|User
-|Can be deleted|DatabaseHandler
+|Can retrieve its property values|[DatabaseInstance](#databaseinstance)
+|Knows which data object contains the image|
+|Knows the url to the image|
+|Can be deleted|
 |Can be updated|
+
 ---
-### DatabaseHandler
+
+### Event
 |Responsibilities|Collaborators|
 |--|--|
-|Contains an active connection to the Firebase database|User
-|Updates events, facilities, and users when the database is updated|Event
-|Updates the database upon changes in the events, facilities and users|Facility
-|Can retrieve a list of users, events, facilities, and images|Notification
-|Can add/update images and notifications|Image
-|Can retrieve a list of notification for a user|UserProfileEdit
-|Knows if there is a user associated for a device|FacilityProfileEdit
-|Can create a new facility/user/event|ImageSelector
-|Handles validation of information for a facility/user/event|EventProfileEdit
-||EventProfile
+|Can retrieve its property values|[DatabaseInstance](#databaseinstance)
+|Can edit its editable property values|[Facility](#facility)
+|Knows when its registration is open|[User](#user)
+|Knows the current amount of user in the waitlist and enrolled|[EventAssociation](#eventassociation)
+|Can update the count of users in the waitlist and enrolled|[DatabaseQuery](#databasequery)
+|Can add a user to the waitlist|
+|Can retrieve the association of a user to the event|
+|Can retrieve all users associated to the event by status|
+|Can modify the association status of a selection of users associated with the event|
+|Can notify a selection of users associated with the event with a custom or hardcoded notification|
+|Can retrieve a random selection of n users on the waitlist|
+|Creates the QR code and handles its hashed data|
+|Can be deleted and deletes all associations and its image|
+
+---
+
+### EventAssociation
+
+|Responsibilities|Collaborators|
+|--|--|
+|Can retrieve its property values|[DatabaseInstance](#databaseinstance)
+|Can edit its editable property values|[User](#user)
+|Knows the status of the association between a user and an event|[Event](#event)
+|Can modify the status|
+|Knows where the user joined the waitlist of the event from|
+|Can notify the user|
+|Can be deleted|
+
+---
 
 # Activities
 
