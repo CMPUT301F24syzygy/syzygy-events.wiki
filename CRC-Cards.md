@@ -118,6 +118,29 @@
 |Can notify the user|
 |Can be deleted|
 
+### PropertyWrapper
+
+|Responsibilities|Collaborators|
+|--|--|
+|Contains the meta data and value of a property for a database instance|[DatabaseInstance](#databaseinstance)
+|Knows if the property is editable|
+|Knows the type of the property|
+|Knows if the property is an instance|
+|Can validate the value|
+|Knows if the instance property can be null|
+|Knows if the instance should be deleted when the owner instance is deleted|
+
+### EventQueryModifier
+
+|Responsibilities|Collaborators|
+|--|--|
+|Contains a list of event associations|[Database](#database)
+|Can notify the users of the associations|[EventAssociation](#eventassociation)
+|Can update the statuses of the associations|[Event](#event)
+||[User](#user)
+||[Notification](#notification)
+
+
 # Activities
 
 
