@@ -25,7 +25,7 @@
 |Knows if the property should cascade delete|[EventAssociation](#eventassociation)
 |Notifies the database upon modifications|[Image](#image)
 |Receives modifications from the database|[Notification](#notification)
-|Alerts listeners of modifications|
+|Alerts listeners of modifications|[PropertyWrapper](#propertywrapper)
 |Handles validation of properties|
 |Can be initialized|
 |Can be deleted|
@@ -97,7 +97,7 @@
 |Knows when its registration is open|[User](#user)
 |Knows the current amount of user in the waitlist and enrolled|[EventAssociation](#eventassociation)
 |Can update the count of users in the waitlist and enrolled|[DatabaseQuery](#databasequery)
-|Can add a user to the waitlist|
+|Can add a user to the waitlist|[EventQueryModifier](#eventquerymodifier)
 |Can retrieve the association of a user to the event|
 |Can retrieve all users associated to the event by status|
 |Can modify the association status of a selection of users associated with the event|
@@ -113,7 +113,7 @@
 |Can retrieve its property values|[DatabaseInstance](#databaseinstance)
 |Can edit its editable property values|[User](#user)
 |Knows the status of the association between a user and an event|[Event](#event)
-|Can modify the status|
+|Can modify the status|[EventQueryModifier](#eventquerymodifier)
 |Knows where the user joined the waitlist of the event from|
 |Can notify the user|
 |Can be deleted|
