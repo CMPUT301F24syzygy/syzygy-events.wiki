@@ -72,6 +72,8 @@
 |[Database](#database)|assoc|1|
 |[EventAssociation](#eventassociation)|agg|0..*|
 |[Notification](#notification)|assoc|0..*|
+|[Event](#event)|assoc|1|
+|[User](#user)|assoc|0..*|
 
 ### EventAssociation
 
