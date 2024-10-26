@@ -82,14 +82,14 @@
 |[DatabaseInstance](#databaseinstance)|inher|-|
 |[Event](#event)|agg|1|
 |[User](#user)|agg|1|
-|[QueryModifier](#querymodifier)|assoc|1|
+|[EventAssociationQueryModifier](#EventAssociationQueryModifier)|assoc|1|
 
 ### Event
 
 |-> Class|Type|Count|
 |--|--|--|
 |[DatabaseInstance](#databaseinstance)|inher|-|
-|[QueryModifier](#querymodifier)|assoc|0..*|
+|[EventAssociationQueryModifier](#EventAssociationQueryModifier)|assoc|0..*|
 |[Facility](#facility)|agg|1|
 |[DatabaseQuery](#databasequery)|assoc|0..*|
 |[User](#user)|assoc|0..*|
