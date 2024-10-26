@@ -14,8 +14,6 @@
 |Can fetch all loaded instances of the app|
 |Handles errors within database instances and queries|
 
----
-
 ### DatabaseInstance
 
 |Responsibilities|Collaborators|
@@ -34,8 +32,6 @@
 |Can auto delete if a property's instance is deleted|
 |Can delete property instances upon deletion|
 
----
-
 ### DatabaseQuery
 
 |Responsibilities|Collaborators|
@@ -45,8 +41,6 @@
 |Knows if its on the first/last page|
 |Knows if updates or deletions have occured|
 |Can refresh data|
-
----
 
 ### DatabaseInfLoadQuery
 
@@ -58,8 +52,6 @@
 |Know if updates or deletions have occurred|
 |Can refresh data|
 
----
-
 ### User
 |Responsibilities|Collaborators|
 |--|--|
@@ -69,8 +61,6 @@
 |Knows if it has admin privileges|
 |Can be deleted and deletes all its notifications and associations, its image, and its facility|
 
----
-
 ### Facility
 |Responsibilities|Collaborators|
 |--|--|
@@ -78,8 +68,6 @@
 |Can edit its editable property values|[User](#user)
 |Knows its organizer|[Image](#image)
 |Can be deleted and deletes all its events|
-
----
 
 ### Notification
 
@@ -92,8 +80,6 @@
 |Knows the event associated with the notification|
 |Can be deleted|
 
----
-
 ### Image
 |Responsibilities|Collaborators|
 |--|--|
@@ -102,8 +88,6 @@
 |Knows the url to the image|
 |Can be deleted|
 |Can be updated|
-
----
 
 ### Event
 |Responsibilities|Collaborators|
@@ -122,8 +106,6 @@
 |Creates the QR code and handles its hashed data|
 |Can be deleted and deletes all associations and its image|
 
----
-
 ### EventAssociation
 
 |Responsibilities|Collaborators|
@@ -135,8 +117,6 @@
 |Knows where the user joined the waitlist of the event from|
 |Can notify the user|
 |Can be deleted|
-
----
 
 # Activities
 
