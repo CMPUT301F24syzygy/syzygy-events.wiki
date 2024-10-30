@@ -49,7 +49,7 @@ Questions:
 - TA will get back to us about the notification who sends and what do the settings prevent
 
 Tasks:
-- Kyle and Caly to do testing. No need to do uri so will both share database
+- Kyle and Caly to do testing. No need to do ui so will both share database
   - Can start tonight after we hook up the lottery system
 - Ritish to work on prettyifying the ui, also bring android phone for testing next week.
 - Devyn and Gareth to finish hooking up functionality (to be done by Friday)
