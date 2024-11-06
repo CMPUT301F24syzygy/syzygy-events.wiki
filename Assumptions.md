@@ -256,13 +256,13 @@ N/A
 
 Map of statuses and movement between
 
-
+```
 [            ] <----------------------decline--- [       ]
 [Not Attached] --join--> [Waitlist] --lottery--> [Invited] --accept--> [Enrolled]      [Cancelled]
 [            ] <-leave-- [        ]              [       ] --remove------------------> [         ]
                          [        ] -------------------------remove------------------> [         ]
                          [        ] <-------------------------join-------------------- [         ]        
-
+```
 Notes 
 - the join can only happen before the registration closes
 - lottery only applies if the user was sampled
