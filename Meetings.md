@@ -23,26 +23,32 @@ Gareth:
 - Complete: Complete majority of database
 - To do: Test database and hook database up to ui
 - Blocking: Waiting on ui
+
 Devyn:
 - Complete: Working on UI
 - To do: Finish working on UI then start hooking up database
 - Blocking: Testing of database
+
 Kyle:
 - Complete:
 - To do: Testing
 - Blocking: UI and Database
+
 Ritish:
 - Complete:
 - To do: Testing
 - Blocking: UI and Database
+
 Caly:
 - Complete: 
 - To do: Testing
 - Blocking: UI and Database
+
 Richie:
 - Complete: 
 - To do: UML
 - Blocking: UI and Database
+
 
 
 Questions
