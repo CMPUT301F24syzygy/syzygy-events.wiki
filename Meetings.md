@@ -94,22 +94,27 @@ Gareth:
 - Complete: Extra database functionality, Database CRC
 - To do: Hook up to UI, Test database
 - Blocking:
+
 Devyn:
 - Complete: Finish UI and hook up to database
 - To do:
 - Blocking:
+
 Kyle:
 - Complete:
 - To do: Testing
 - Blocking:
+
 Ritish:
 - Complete:
 - To do: Testing
 - Blocking:
+
 Caly:
 - Complete:
 - To do: Testing
 - Blocking:
+
 Richie:
 - Complete:
 - To do:
@@ -139,22 +144,27 @@ Gareth:
 - Complete: Database hook up to UI for Part 1
 - To do: CRC cards for frontend
 - Blocking:
+
 Devyn:
 - Complete: UI for part 1
 - To do: Docstrings for frontend
 - Blocking:
+
 Kyle:
 - Complete: 
 - To do: Testing, prettifying.
 - Blocking:
+
 Ritish:
 - Complete: Set up github actions
 - To do: Testing, checking through app for visual bugs 
 - Blocking:
+
 Caly:
 - Complete:
 - To do: Testing
 - Blocking: Needs admin access for testing purposes
+
 Richie:
 - Complete:
 - To do: Get all the icons, replace photos on ui mockup with screenshots from up
@@ -169,22 +179,27 @@ Gareth:
 - Complete:
 - To do:
 - Blocking:
+
 Devyn:
 - Complete:
 - To do:
 - Blocking:
+
 Kyle:
 - Complete:
 - To do:
 - Blocking:
+
 Ritish:
 - Complete:
 - To do:
 - Blocking:
+
 Caly:
 - Complete:
 - To do:
 - Blocking:
+
 Richie:
 - Complete:
 - To do:
