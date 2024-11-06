@@ -1,3 +1,5 @@
+# Start of meetings
+
 ## 10/22/2024
 
 Discussed feedback over project 2. 
@@ -16,6 +18,32 @@ Assigned tasks for upcoming week
 - Richie to do UML once Gareth and Devyn complete with CRC
 - Ritish (assign people issues and and assign dates smartly) add issues if needed
 - Ritish to be research guy as needed
+
+Gareth:
+- Complete: Complete majority of database
+- To do: Test database and hook database up to ui
+- Blocking: Waiting on ui
+Devyn:
+- Complete: Working on UI
+- To do: Finish working on UI then start hooking up database
+- Blocking: Testing of database
+Kyle:
+- Complete:
+- To do: Testing
+- Blocking: UI and Database
+Ritish:
+- Complete:
+- To do: Testing
+- Blocking: UI and Database
+Caly:
+- Complete: 
+- To do: Testing
+- Blocking: UI and Database
+Richie:
+- Complete: 
+- To do: UML
+- Blocking: UI and Database
+
 
 Questions
 - Capacity to implementation
@@ -55,7 +83,60 @@ Tasks:
 - Devyn and Gareth to finish hooking up functionality (to be done by Friday)
 - Richie to work on UML
 
+
+Gareth:
+- Complete: Extra database functionality, Database CRC
+- To do: Hook up to UI, Test database
+- Blocking:
+Devyn:
+- Complete: Finish UI and hook up to database
+- To do:
+- Blocking:
+Kyle:
+- Complete:
+- To do: Testing
+- Blocking:
+Ritish:
+- Complete:
+- To do: Testing
+- Blocking:
+Caly:
+- Complete:
+- To do: Testing
+- Blocking:
+Richie:
+- Complete:
+- To do:
+- Blocking:
+
+
 11/5/2024
+
+Gareth:
+- Complete: Database hook up to UI for Part 1
+- To do: CRC cards for frontend
+- Blocking:
+Devyn:
+- Complete: UI for part 1
+- To do: Docstrings for frontend, UI mockup
+- Blocking:
+Kyle:
+- Complete: 
+- To do: Testing, prettifying.
+- Blocking:
+Ritish:
+- Complete: Set up actions
+- To do: Testing
+- Blocking:
+Caly:
+- Complete:
+- To do: Testing
+- Blocking: Needs admin access for testing purposes
+Richie:
+- Complete:
+- To do: Get icons for everything
+- Blocking:
+
 
 
 
@@ -64,3 +145,28 @@ each person needs to answer
  - what did you do
  - what are you going to do
  - what is blocking you
+
+Gareth:
+- Complete:
+- To do:
+- Blocking:
+Devyn:
+- Complete:
+- To do:
+- Blocking:
+Kyle:
+- Complete:
+- To do:
+- Blocking:
+Ritish:
+- Complete:
+- To do:
+- Blocking:
+Caly:
+- Complete:
+- To do:
+- Blocking:
+Richie:
+- Complete:
+- To do:
+- Blocking:
