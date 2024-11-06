@@ -54,3 +54,13 @@ Tasks:
 - Ritish to work on prettyifying the ui, also bring android phone for testing next week.
 - Devyn and Gareth to finish hooking up functionality (to be done by Friday)
 - Richie to work on UML
+
+11/5/2024
+
+
+
+TODO - Change to scrum
+each person needs to answer
+ - what did you do
+ - what are you going to do
+ - what is blocking you
