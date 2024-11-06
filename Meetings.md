@@ -110,7 +110,22 @@ Richie:
 - Blocking:
 
 
-11/5/2024
+## 11/5/2024
+
+Change who's doing what
+- Gareth and Devyn will now do the UML since it will be easier since they did most of code.
+- Caly, Ritish and Kyle will focus on testing to get that complete
+- Ritish and Kyle will check over app to look for visual bugs (things that look bad)
+- Ritchie will do the UI mockup based on the current state of app
+
+Testing
+- Caly to test models and controllers
+- Ritish and Kyle will split up user story testing
+- Caly hooked up testing to use different database
+- Testing will be split different files
+  - File for each model and controller
+  - File for admin, user, organizer
+- Caly need admin for github to link automated testing with database.
 
 Gareth:
 - Complete: Database hook up to UI for Part 1
@@ -118,15 +133,15 @@ Gareth:
 - Blocking:
 Devyn:
 - Complete: UI for part 1
-- To do: Docstrings for frontend, UI mockup
+- To do: Docstrings for frontend
 - Blocking:
 Kyle:
 - Complete: 
 - To do: Testing, prettifying.
 - Blocking:
 Ritish:
-- Complete: Set up actions
-- To do: Testing
+- Complete: Set up github actions
+- To do: Testing, checking through app for visual bugs 
 - Blocking:
 Caly:
 - Complete:
@@ -134,8 +149,8 @@ Caly:
 - Blocking: Needs admin access for testing purposes
 Richie:
 - Complete:
-- To do: Get icons for everything
-- Blocking:
+- To do: Get all the icons, replace photos on ui mockup with screenshots from up
+- Blocking: Final touch ups to ui
 
 
 
