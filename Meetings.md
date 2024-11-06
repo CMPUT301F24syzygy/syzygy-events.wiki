@@ -126,6 +126,7 @@ Testing
   - File for each model and controller
   - File for admin, user, organizer
 - Caly need admin for github to link automated testing with database.
+  - Gareth has now given Caly admin privledges
 
 Gareth:
 - Complete: Database hook up to UI for Part 1
