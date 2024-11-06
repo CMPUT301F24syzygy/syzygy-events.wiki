@@ -117,6 +117,7 @@ Change who's doing what
 - Caly, Ritish and Kyle will focus on testing to get that complete
 - Ritish and Kyle will check over app to look for visual bugs (things that look bad)
 - Ritchie will do the UI mockup based on the current state of app
+- Gareth to fix placeholder photo and error photos
 
 Testing
 - Caly to test models and controllers
