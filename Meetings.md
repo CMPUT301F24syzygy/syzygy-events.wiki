@@ -155,11 +155,7 @@ Richie:
 
 
 
-TODO - Change to scrum
-each person needs to answer
- - what did you do
- - what are you going to do
- - what is blocking you
+## TEMPLATE
 
 Gareth:
 - Complete:
