@@ -144,7 +144,7 @@
 # Activities
 
 
-### NavigationBar
+### SyzygyApplication
 |Responsibilities|Collaborators|
 |--|--|
 |Knows which activity is currently selected|User
