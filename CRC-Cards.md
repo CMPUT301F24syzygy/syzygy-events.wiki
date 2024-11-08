@@ -1,5 +1,13 @@
 # Data Classes
 
+### Dissolvable
+
+|Responsibilities|Collaborators|
+|--|--|
+|Designates classes which are stored in the database|[DatabaseInstance](#databaseinstance)|
+|SubClasses are stored in cache and loaded dynamically|[DatabaseQuery](#databasequery)|
+|Subclasses must be *dissolved* after end of use|[DatabaseInfLoadQuery](#databaseinfloadquery)|
+
 ### Database
 
 |Responsibilities|Collaborators|
@@ -160,7 +168,16 @@
 |Updates the buttons with a selected overlay if the corresponding fragment or sub-fragment is selected|
 |Updates a menu list with the available activities|
 |Notifies the activity with a request to change fragments|
----
+
+### SyzygyApplication
+|Responsibilities|Collaborators|
+|--|--|
+|Superclass of all activities used by the application|SignupAcitivity
+|Contains helper methods for the application|EntrantActivity
+||OrganizerActivity
+||AdminActivity
+||InitActivity
+||SyzygyApplication
 
 ### SignupActivity
 |Responsibilities|Collaborators|
@@ -168,7 +185,7 @@
 |Knows if there is a user account association with the device|UserProfileEdit
 |Handles the sign-up fragment if an account is not associated|NavigationBar
 
----
+
 ### EntrantActivity
 |Responsibilities|Collaborators|
 |--|--|
@@ -180,7 +197,8 @@
 ||FacilityProfile
 ||QRScan
 ||NavigationBar
----
+
+
 ### OrganizerActivity
 |Responsibilities|Collaborators|
 |--|--|
@@ -192,7 +210,7 @@
 ||SendNotification
 ||MyFacilityEvents
 ||NavigationBar
----
+
 ### AdminActivity
 |Responsibilities|Collaborators|
 |--|--|
@@ -204,6 +222,11 @@
 |Can switch between fragments|ImageBrowse
 ||NavigationBar
 
+### InitActivity
+|Responsibilities|Collaborators|
+|--|--|
+|Displays the loading bar upon initialization of the app|
+
 # Fragments
 
 ### UserProfile
@@ -213,7 +236,7 @@
 |Displays the user profile image|NavigationBar
 |Knows if the user can edit the profile|UserProfileEdit
 |Knows if the user can delete the profile|
----
+
 ### UserProfileEdit
 |Responsibilities|Collaborators|
 |--|--|
@@ -221,13 +244,12 @@
 |Validates the required fields|NavigationBar
 |Updates the profile|UserProfile
 ||ImageSelector
----
+
 ### ImageSelector
 |Responsibilities|Collaborators|
 |--|--|
 |Accesses the system files to allow the user to select a photo|Image
 |Displays the currently selected photo|NavigationBar
----
 
 ### FacilityProfile
 |Responsibilities|Collaborators|
@@ -237,7 +259,7 @@
 |Displays a map of the facility location|NavigationBar
 |Knows if the user can edit the facility|FacilityProfileEdit
 |Knows if the user can delete the facility|
----
+
 ### FacilityProfileEdit
 |Responsibilities|Collaborators|
 |--|--|
@@ -246,7 +268,7 @@
 |Updates the profile|NavigationBar
 ||FacilityProfile
 ||ImageSelector
----
+
 ### EventProfile
 |Responsibilities|Collaborators|
 |--|--|
@@ -259,7 +281,7 @@
 |Allows for the user to select attached users to remove or invite|
 |Handles the buttons and dialogs which interact with the lottery system|     
 |Displays the QR code|
----
+
 ### EventProfileEdit
 |Responsibilities|Collaborators|
 |--|--|
@@ -268,7 +290,7 @@
 |Updates the event|NavigationBar
 ||EventProfile
 ||ImageSelector
----
+
 ### MyEntrantEvents
 |Responsibilities|Collaborators|
 |--|--|
@@ -277,7 +299,7 @@
 |Handles navigation to the respective event on button click|EventProfile
 |Handles the search bar|
 |Can filter the displayed list based on a text like search|
----
+
 ### MyFacilityEvents
 |Responsibilities|Collaborators|
 |--|--|
@@ -286,7 +308,7 @@
 |Handles navigation to the respective event on button click|FacilityProfile
 |Handles the search bar|
 |Can filter the displayed list based on a text like search|
----
+
 ### MyNotifications
 |Responsibilities|Collaborators|
 |--|--|
@@ -296,14 +318,14 @@
 |Knows how many notifications are unread|
 |Displays the number of notifications that are unread|
 |Orders the list of notifications by time sent|
----
+
 ### SendNotification
 |Responsibilities|Collaborators|
 |--|--|
 |Handles the fields required to send a notification|Notification
 |Validates the required fields|NavigationBar
 |Updates the database|
----
+
 ### QRScan
 |Responsibilities|Collaborators|
 |--|--|
@@ -312,7 +334,7 @@
 |Knows which event to link to from the QR code|
 |Navigates the user to the QR code upon detection|
 |Alerts the user if the QR code is invalid|
----
+
 ### ProfileBrowse
 |Responsibilities|Collaborators|
 |--|--|
@@ -321,7 +343,7 @@
 |Handles navigation to the respective profile on button click|
 |Handles the search bar|
 |Can filter the displayed list based on a text like search|
----
+
 ### EventBrowse
 |Responsibilities|Collaborators|
 |--|--|
@@ -330,7 +352,7 @@
 |Handles navigation to the respective event profile on button click|
 |Handles the search bar|
 |Can filter the displayed list based on a text like search|
----
+
 ### ImageBrowse
 |Responsibilities|Collaborators|
 |--|--|
@@ -342,6 +364,6 @@
 |Allows the user to delete an image from the database|
 |Handles the search bar|
 |Can filter the displayed list based on a text like search|
----
+
 
  
