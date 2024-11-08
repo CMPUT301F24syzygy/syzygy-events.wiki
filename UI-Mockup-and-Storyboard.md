@@ -228,3 +228,22 @@ All changes will be automatically applied to the database. For changes that need
 ### 03.07.01
 
 <img width="1442" alt="Screen Shot 2024-10-15 at 3 52 08 PM" src="https://github.com/user-attachments/assets/56e26163-a418-47cc-a3fc-3e5748b5ed5a">
+
+<img width="325" alt="Screen Shot 2024-11-08 at 4 18 28 PM" src="https://github.com/user-attachments/assets/45855abd-be0f-4716-801f-8b9713acba9d">
+
+<img width="336" alt="Screen Shot 2024-11-08 at 4 18 06 PM" src="https://github.com/user-attachments/assets/09a6d461-f4ee-4e06-a25b-a619141708f4">
+
+
+<img width="327" alt="Screen Shot 2024-11-08 at 4 17 50 PM" src="https://github.com/user-attachments/assets/73038ca3-dc2f-491e-aa0b-72a475c46cec">
+
+<img width="335" alt="Screen Shot 2024-11-08 at 4 17 30 PM" src="https://github.com/user-attachments/assets/867068be-785e-40d6-abeb-8dcc507dba75">
+<img width="337" alt="Screen Shot 2024-11-08 at 4 17 04 PM" src="https://github.com/user-attachments/assets/b35b3556-8a7e-44e9-b6c0-16405ed38acc">
+
+<img width="328" alt="Screen Shot 2024-11-08 at 4 15 22 PM" src="https://github.com/user-attachments/assets/c3651057-c4dd-4450-b6b0-ef6b274ec188">
+<img width="333" alt="Screen Shot 2024-11-08 at 4 15 05 PM" src="https://github.com/user-attachments/assets/968544a6-1afd-477a-a13b-a49fa2812598">
+<img width="330" alt="Screen Shot 2024-11-08 at 4 10 44 PM" src="https://github.com/user-attachments/assets/148543d3-9cfa-43f8-a5ab-f84ce5646b39">
+<img width="337" alt="Screen Shot 2024-11-08 at 4 10 04 PM" src="https://github.com/user-attachments/assets/34409ee3-ea0e-49a9-92c9-592c624e05a1">
+<img width="324" alt="Screen Shot 2024-11-08 at 4 09 30 PM" src="https://github.com/user-attachments/assets/66718b2b-e489-41a2-a7f1-80a9e246cf2b">
+
+<img width="324" alt="Screen Shot 2024-11-08 at 4 09 01 PM" src="https://github.com/user-attachments/assets/122971d5-cecc-4d7a-9e5f-187d55316503">
+
