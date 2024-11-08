@@ -1,5 +1,3 @@
-# Start of meetings
-
 ## 10/22/2024
 
 Sprint Leader: Gareth
