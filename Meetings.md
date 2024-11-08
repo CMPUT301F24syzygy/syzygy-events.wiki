@@ -2,6 +2,8 @@
 
 ## 10/22/2024
 
+Sprint Leader: Gareth
+
 Discussed feedback over project 2. 
 - All good, maybe some backlog ranked to high risk but otherwise good
 
@@ -36,8 +38,8 @@ Kyle:
 
 Ritish:
 - Complete:
-- To do: Testing
-- Blocking: UI and Database
+- To do: Assign people, research problems
+- Blocking: 
 
 Caly:
 - Complete: 
@@ -63,6 +65,8 @@ Questions
 
 
 ## 10/29/2024
+
+Sprint Leader: Gareth
 
 Everybody tested and went through the app
 
@@ -106,8 +110,8 @@ Kyle:
 - Blocking:
 
 Ritish:
-- Complete:
-- To do: Testing
+- Complete: Assigning
+- To do: checking how to make ui look better
 - Blocking:
 
 Caly:
@@ -117,11 +121,13 @@ Caly:
 
 Richie:
 - Complete:
-- To do:
+- To do: UML
 - Blocking:
 
 
 ## 11/5/2024
+
+Sprint Leader: Gareth
 
 Change who's doing what
 - Gareth and Devyn will now do the UML since it will be easier since they did most of code.
@@ -152,7 +158,7 @@ Devyn:
 
 Kyle:
 - Complete: 
-- To do: Testing, prettifying.
+- To do: Testing.
 - Blocking:
 
 Ritish:
@@ -167,7 +173,7 @@ Caly:
 
 Richie:
 - Complete:
-- To do: Get all the icons, replace photos on ui mockup with screenshots from up
+- To do: Get all the icons, replace photos on ui mockup with screenshots from up, Testing application
 - Blocking: Final touch ups to ui
 
 
