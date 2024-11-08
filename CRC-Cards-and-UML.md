@@ -1,4 +1,10 @@
-# Data Classes
+# UML
+
+Please find the uml `.uxf` file [here](https://github.com/CMPUT301F24syzygy/syzygy-events/blob/main/doc/uml.uxf)
+
+![image](https://github.com/user-attachments/assets/ab3e1bb8-a739-4ba3-9ec0-33017beb022b)
+
+# Model Classes
 
 ### Dissolvable
 
