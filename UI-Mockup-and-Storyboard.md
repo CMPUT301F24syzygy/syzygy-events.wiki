@@ -1,7 +1,9 @@
 # Figma
-Click [here](https://www.figma.com/design/VtjTDRCn1otyKSfJV09kM4/301-Mock-up?node-id=69-4244&node-type=canvas&t=WCBl0fdj5JUX0rBZ-0) to access the editable version of the figma. This version contains the proposed Storyboard and layout of the project. (Updated 2024-10-12). Actions are defined between buttons, so use actions to see how navigation occurs between different layouts. All content is contained in the "No Login" file.
+Click [here](https://www.figma.com/design/VtjTDRCn1otyKSfJV09kM4/301-Mock-up?node-id=69-4244&node-type=canvas&t=WCBl0fdj5JUX0rBZ-0) to access the editable version of the figma. This version contains the proposed Storyboard and layout of the project. Actions are defined between buttons, so use actions to see how navigation occurs between different layouts. All content is contained in the "No Login" file.
 
-For the non-editable version, click [here](https://www.figma.com/proto/VtjTDRCn1otyKSfJV09kM4/301-Mock-up?node-id=69-4244&t=7QlETzdarHQzRKIW-1)
+For the non-editable version, click [here](https://www.figma.com/proto/VtjTDRCn1otyKSfJV09kM4/301-Mock-up?node-id=69-4244&t=7QlETzdarHQzRKIW-1).
+
+(Updated 2024-10-12)
 
 # Activities
 
