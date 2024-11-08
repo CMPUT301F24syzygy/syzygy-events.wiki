@@ -7,7 +7,7 @@ For the non-editable version, click [here](https://www.figma.com/proto/VtjTDRCn1
 
 # Activities
 
-Our app comprises of three different activities: Entrant, Organizer, and Admin. A user can navigate between these activities by clicking on their profile icon in the top right corner. Each activity will be given a unique icon (The user profile for Entrant, the facility profile for Organizer, and a gear for Admin), the button to access the menu will change to the active activity's icon.
+Our app comprises of three different activities: Entrant, Organizer, and Admin. A user can navigate between these activities by clicking on their profile icon in the top right corner. Each activity will be given a unique icon (The user profile for Entrant, the facility profile for Organizer, and a user for Admin), the button to access the menu will change to the active activity's icon.
 
 <img width="351" alt="Screen Shot 2024-10-15 at 3 12 01 PM" src="https://github.com/user-attachments/assets/a04a2cf8-9bba-4914-b5ee-c55cc1a641fa">
 
