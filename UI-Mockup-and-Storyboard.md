@@ -16,7 +16,7 @@ In the presented menu, user will only see the activities that are available to t
 
 |Only Entrant|Only Entrant and Organizer|Only Entrant and Admin|All Activities|
 |--|--|--|--|
-|<img width="353" alt="1 z-changeacc" src="https://github.com/user-attachments/assets/955752d0-5461-4c8d-a649-c1798c075676">|<img width="350" alt="c" src="https://github.com/user-attachments/assets/8b9625a7-2689-4613-a350-7bc14b880add">|<img width="351" alt="Screen Shot 2024-10-15 at 3 12 01 PM" src="https://github.com/user-attachments/assets/bd6cb231-a925-4b11-857c-36adc5f384df">|<img width="351" alt="Screen Shot 2024-10-15 at 3 12 01 PM" src="https://github.com/user-attachments/assets/a04a2cf8-9bba-4914-b5ee-c55cc1a641fa">|
+|<img width="353" alt="1 z-changeacc" src="https://github.com/user-attachments/assets/955752d0-5461-4c8d-a649-c1798c075676">|<img width="350" alt="c" src="https://github.com/user-attachments/assets/4901b3d0-62f6-481e-b071-2844f14bce6b">|<img width="351" alt="Screen Shot 2024-10-15 at 3 12 01 PM" src="https://github.com/user-attachments/assets/bd6cb231-a925-4b11-857c-36adc5f384df">|<img width="351" alt="Screen Shot 2024-10-15 at 3 12 01 PM" src="https://github.com/user-attachments/assets/5200f4ec-41f0-48ae-a1d6-e425245d808f">|
 
 ## Gaining Permissions
 
@@ -33,7 +33,7 @@ To access the organization activity, the user must create a facility. To do this
 
 Upon filling out the fields and clicking save, the user will be directed to the [Organization Facility Profile](#facility-profile). Their activity menu will then have the organization activity available under the facility's name.
 
-<img width="350" alt="c" src="https://github.com/user-attachments/assets/8b9625a7-2689-4613-a350-7bc14b880add">
+<img width="350" alt="c" src="https://github.com/user-attachments/assets/4901b3d0-62f6-481e-b071-2844f14bce6b">
 
 ### Admin
 
