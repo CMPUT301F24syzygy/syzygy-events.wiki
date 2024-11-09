@@ -205,13 +205,14 @@ All changes will be automatically applied to the database. For changes that need
 
 ### 02.07.02
 
-### 02.07.03
+### 02.07.03 
 
+(not part 3)
 <img width="1469" alt="Screen Shot 2024-10-15 at 2 58 34 PM" src="https://github.com/user-attachments/assets/98504fe9-4b13-414d-97cd-dd354b5858db">
 
 
 
-## Admin (plan for final project)
+## Admin (plan)
 
 ### 03.01.01
 
