@@ -176,7 +176,8 @@ All changes will be automatically applied to the database. For changes that need
 
 ### 02.04.02
 
-<img width="1437" alt="Screen Shot 2024-10-15 at 2 52 46 PM" src="https://github.com/user-attachments/assets/2a6dd088-96aa-40db-a44c-799e2cf5819e">
+<img width="1407" alt="Screen Shot 2024-11-08 at 7 10 15 PM" src="https://github.com/user-attachments/assets/d9e8977e-8b87-44b1-91f3-3f78f7c74506">
+
 
 ### 02.05.01
 
@@ -184,7 +185,6 @@ All changes will be automatically applied to the database. For changes that need
 
 ### 02.05.03
 
-<img width="1469" alt="Screen Shot 2024-10-15 at 2 57 38 PM" src="https://github.com/user-attachments/assets/b91fb3cd-7a7c-40f4-9edc-9c500fa8e0d1">
 <img width="1406" alt="Screen Shot 2024-11-08 at 7 16 48 PM" src="https://github.com/user-attachments/assets/9eb1f476-5841-4c37-88b8-ac8f91311eb8">
 
 
@@ -210,7 +210,8 @@ All changes will be automatically applied to the database. For changes that need
 <img width="1469" alt="Screen Shot 2024-10-15 at 2 58 34 PM" src="https://github.com/user-attachments/assets/98504fe9-4b13-414d-97cd-dd354b5858db">
 
 
-## Admin
+
+## Admin (plan for final project)
 
 ### 03.01.01
 
