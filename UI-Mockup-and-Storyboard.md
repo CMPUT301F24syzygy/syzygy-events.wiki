@@ -185,6 +185,8 @@ All changes will be automatically applied to the database. For changes that need
 ### 02.05.03
 
 <img width="1469" alt="Screen Shot 2024-10-15 at 2 57 38 PM" src="https://github.com/user-attachments/assets/b91fb3cd-7a7c-40f4-9edc-9c500fa8e0d1">
+<img width="1406" alt="Screen Shot 2024-11-08 at 7 16 48 PM" src="https://github.com/user-attachments/assets/9eb1f476-5841-4c37-88b8-ac8f91311eb8">
+
 
 ### 02.06.01
 
