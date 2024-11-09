@@ -71,7 +71,7 @@ When opening the app, the database will be querried for an account with a matchi
 
 If there is no associated account, the user will be brought to a signup page. This page includes all fields to create a new account. The user cannot navigate to any other page until they have created an account. 
 
-<img width="353" alt="1 a-signup" src="https://github.com/user-attachments/assets/9f4f11d8-7a4e-402a-b5fd-3a38adea325f">
+<img width="353" alt="1 a-signup" src="https://github.com/user-attachments/assets/57d42516-4641-4470-a33e-17df93be116a">
 
 Once signed-up, the user will be directed to the [Entrant User Profile](#user-profile) where they can then navigate to other activities and tabs.
 
