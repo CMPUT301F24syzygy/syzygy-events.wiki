@@ -83,6 +83,11 @@ All views, excluding those that can be directly navigated to from the [navigatio
 
 All changes will be automatically applied to the database. For changes that need to be saved (like profile editing or creation), the database will be updated upon save. All items (events, facilities, images, notifications, user profiles) will be updated automatically when the database is modified and all changes will be reflected on the app immediately; all lists of items will automatically reflect the changes too. In the case of overlapping modifications (e.g. a user open the Edit Profile tab, the profile is then changed in the database, then the user saves their changes on the tab), the modification which occurs last will be taken.
 
+
+## **Organizer:**
+<img width="981" alt="Screen Shot 2024-11-08 at 6 01 50 PM" src="https://github.com/user-attachments/assets/ba017a6b-6f8d-41d5-86b4-befe1f791773">
+
+
 # User Stories
 
 ## User
@@ -237,6 +242,4 @@ For the non-editable version, click [here](https://www.figma.com/proto/VtjTDRCn1
 
 (Updated 2024-10-12)
 
-Organizer Actions:
-<img width="981" alt="Screen Shot 2024-11-08 at 6 01 50 PM" src="https://github.com/user-attachments/assets/ba017a6b-6f8d-41d5-86b4-befe1f791773">
 
