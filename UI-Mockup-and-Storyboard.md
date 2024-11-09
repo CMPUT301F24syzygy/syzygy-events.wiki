@@ -1,10 +1,3 @@
-# Figma
-Click [here](https://www.figma.com/design/VtjTDRCn1otyKSfJV09kM4/301-Mock-up?node-id=69-4244&node-type=canvas&t=WCBl0fdj5JUX0rBZ-0) to access the editable version of the figma. This version contains the proposed Storyboard and layout of the project. Actions are defined between buttons, so use actions to see how navigation occurs between different layouts. All content is contained in the "No Login" file.
-
-For the non-editable version, click [here](https://www.figma.com/proto/VtjTDRCn1otyKSfJV09kM4/301-Mock-up?node-id=69-4244&t=7QlETzdarHQzRKIW-1).
-
-(Updated 2024-10-12)
-
 # Activities
 
 Our app comprises of three different activities: Entrant, Organizer, and Admin. A user can navigate between these activities by clicking on their profile icon in the top right corner. Each activity will be given a unique icon (The user profile for Entrant, the facility profile for Organizer, and a user for Admin), the button to access the menu will change to the active activity's icon.
@@ -236,6 +229,14 @@ All changes will be automatically applied to the database. For changes that need
 ### 03.07.01
 
 <img width="1442" alt="Screen Shot 2024-10-15 at 3 52 08 PM" src="https://github.com/user-attachments/assets/56e26163-a418-47cc-a3fc-3e5748b5ed5a">
+
+# Figma
+Click [here](https://www.figma.com/design/VtjTDRCn1otyKSfJV09kM4/301-Mock-up?node-id=69-4244&node-type=canvas&t=WCBl0fdj5JUX0rBZ-0) to access the editable version of the figma. This version contains the proposed Storyboard and layout of the project. Actions are defined between buttons, so use actions to see how navigation occurs between different layouts. All content is contained in the "No Login" file.
+
+For the non-editable version, click [here](https://www.figma.com/proto/VtjTDRCn1otyKSfJV09kM4/301-Mock-up?node-id=69-4244&t=7QlETzdarHQzRKIW-1).
+
+(Updated 2024-10-12)
+
 1
 <img width="325" alt="Screen Shot 2024-11-08 at 4 18 28 PM" src="https://github.com/user-attachments/assets/45855abd-be0f-4716-801f-8b9713acba9d">
 2
