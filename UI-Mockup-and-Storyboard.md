@@ -85,7 +85,8 @@ All changes will be automatically applied to the database. For changes that need
 
 ### Story Board (Halfway Point)
 ## **Entrant:**
-<img width="1292" alt="Screen Shot 2024-11-08 at 6 35 33 PM" src="https://github.com/user-attachments/assets/47cf013d-6ae9-4c99-ac0d-7010b2a97d3d">
+<img width="1401" alt="Screen Shot 2024-11-08 at 6 53 17 PM" src="https://github.com/user-attachments/assets/ba171509-7644-49d2-8b76-3b26f12241ee">
+
 
 ## **Organizer:**
 <img width="981" alt="Screen Shot 2024-11-08 at 6 01 50 PM" src="https://github.com/user-attachments/assets/ba017a6b-6f8d-41d5-86b4-befe1f791773">
