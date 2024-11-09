@@ -237,6 +237,6 @@ For the non-editable version, click [here](https://www.figma.com/proto/VtjTDRCn1
 
 (Updated 2024-10-12)
 
-
+Organizer Actions:
 <img width="981" alt="Screen Shot 2024-11-08 at 6 01 50 PM" src="https://github.com/user-attachments/assets/ba017a6b-6f8d-41d5-86b4-befe1f791773">
 
