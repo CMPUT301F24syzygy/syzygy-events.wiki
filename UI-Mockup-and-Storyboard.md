@@ -54,9 +54,9 @@ Each activity contains multiple different tabs which can be cycled through using
 
 ## Organizer
 
-|<img width="353" alt="1 a-signup" src="https://github.com/user-attachments/assets/0bc16575-5fa2-495d-88d1-4da32391a6f7">|
+|<img width="353" alt="1 a-signup" src="https://github.com/user-attachments/assets/0831e701-72cb-4255-8f37-7bc68ba84611">|
 |:--:|
-|<h3>Facility Profile</h3><p>The user icon navigates to the Facility Profile. Alongside the facility's location and information, this tab contains the ability for the user to edit the profile and profile image</p><img width="349" alt="b" src="https://github.com/user-attachments/assets/57e93e7b-8c31-4d15-be7e-d18b07adb181"><img width="348" alt="d" src="https://github.com/user-attachments/assets/95bdd825-37bf-47ba-9b5c-65949b2a23c6">|
+|<h3>Facility Profile</h3><p>The user icon navigates to the Facility Profile. Alongside the facility's location and information, this tab contains the ability for the user to edit the profile and profile image</p><img width="349" alt="b" src="https://github.com/user-attachments/assets/98fe1b07-dfd2-4c27-83d2-707743261f70"><img width="348" alt="d" src="https://github.com/user-attachments/assets/0f817034-cb7d-4b7e-a6b5-222f4ae5b5d1">|
 |<h3>Facility Events</h3><p>The calendar icon navigates to the facility's events. This list displays all events that were created under this facility. Each list item will navigate the user to the respective event profile which contains all associated users and buttons to invite/remove/notify users. This list is ordered alphabetically and can be filtered by text like.</p><img width="357" alt="e" src="https://github.com/user-attachments/assets/114fba0b-b566-4e52-b06f-a1db7fe28362"><img width="354" alt="g" src="https://github.com/user-attachments/assets/3b85ce43-b818-439b-bf29-3b7ea2c87ae5"><img width="352" alt="f" src="https://github.com/user-attachments/assets/bcb874f8-2821-4ec3-839c-f6b61e6583f8">|
 |<h3>Create Event</h3><p>The plus icon to the Create Event tab. This allows the user to create a new event under the facility</p><img width="358" alt="y" src="https://github.com/user-attachments/assets/cf23b70f-9540-428b-bd1d-3e21a238cdba">|
 
