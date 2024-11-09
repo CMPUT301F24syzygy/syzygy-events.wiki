@@ -272,3 +272,5 @@ For the non-editable version, click [here](https://www.figma.com/proto/VtjTDRCn1
 23<img width="340" alt="Screen Shot 2024-11-08 at 4 22 26 PM" src="https://github.com/user-attachments/assets/1b1562fe-6f40-4158-bbbd-0414f7b72083">
 
 24<img width="328" alt="Screen Shot 2024-11-08 at 4 23 19 PM" src="https://github.com/user-attachments/assets/1d110b41-3546-49e0-811b-26dda54b4a87">
+<img width="981" alt="Screen Shot 2024-11-08 at 6 01 50 PM" src="https://github.com/user-attachments/assets/ba017a6b-6f8d-41d5-86b4-befe1f791773">
+
