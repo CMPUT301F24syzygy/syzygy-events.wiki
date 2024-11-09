@@ -57,7 +57,7 @@ Each activity contains multiple different tabs which can be cycled through using
 |<img width="353" alt="1 a-signup" src="https://github.com/user-attachments/assets/0831e701-72cb-4255-8f37-7bc68ba84611">|
 |:--:|
 |<h3>Facility Profile</h3><p>The user icon navigates to the Facility Profile. Alongside the facility's location and information, this tab contains the ability for the user to edit the profile and profile image</p><img width="349" alt="b" src="https://github.com/user-attachments/assets/c3651057-c4dd-4450-b6b0-ef6b274ec188"><img width="348" alt="d" src="https://github.com/user-attachments/assets/968544a6-1afd-477a-a13b-a49fa2812598">|
-|<h3>Facility Events</h3><p>The calendar icon navigates to the facility's events. This list displays all events that were created under this facility. Each list item will navigate the user to the respective event profile which contains all associated users and buttons to invite/remove/notify users.</p><img width="357" alt="e" src="https://github.com/user-attachments/assets/122971d5-cecc-4d7a-9e5f-187d55316503"><img width="354" alt="g" src="https://github.com/user-attachments/assets/122971d5-cecc-4d7a-9e5f-187d55316503"><img width="352" alt="f" src="https://github.com/user-attachments/assets/c718cac4-0395-463c-9103-0661a575e336">|
+|<h3>Facility Events</h3><p>The calendar icon navigates to the facility's events. This list displays all events that were created under this facility. Each list item will navigate the user to the respective event profile which contains all associated users and buttons to invite/remove/notify users.</p><img width="357" alt="e" src="https://github.com/user-attachments/assets/b35b3556-8a7e-44e9-b6c0-16405ed38acc"><img width="354" alt="g" src="https://github.com/user-attachments/assets/122971d5-cecc-4d7a-9e5f-187d55316503"><img width="352" alt="f" src="https://github.com/user-attachments/assets/c718cac4-0395-463c-9103-0661a575e336">|
 |<h3>Create Event</h3><p>The plus icon to the Create Event tab. This allows the user to create a new event under the facility</p><img width="358" alt="y" src="https://github.com/user-attachments/assets/73038ca3-dc2f-491e-aa0b-72a475c46cec">|
 
 ## Admin
@@ -74,7 +74,7 @@ Each activity contains multiple different tabs which can be cycled through using
 
 When opening the app, the database will be querried for an account with a matching device ID. If found the, user will be brought to the [Entrant User Profile](#user-profile) and be signed into that account for the duration of the app.
 
-<img width="351" alt="1 b-profiletab" src="https://github.com/user-attachments/assets/f79a1af6-f50c-434b-bb6e-67baf44ffacd">
+<img width="351" alt="1 b-profiletab" src="https://github.com/user-attachments/assets/22f9b823-71ac-454e-903c-447aac99f1a4">
 
 If there is no associated account, the user will be brought to a signup page. This page includes all fields to create a new account. The user cannot navigate to any other page until they have created an account. 
 
