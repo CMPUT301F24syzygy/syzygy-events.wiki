@@ -212,7 +212,7 @@ Ritish:
 - Blocking:
 
 Caly:
-- Complete: Testing for Part 1
+- Complete: Testing for Part 1, set up github actions, set up firebase for testing
 - To do: Finish Unit test then start on User Story tests
 - Blocking:
 
@@ -220,6 +220,10 @@ Richie:
 - Complete:
 - To do:
 - Blocking:
+
+
+Demo Notes:
+- create out-of-app notifications
 
 
 ## TEMPLATE
