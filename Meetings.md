@@ -175,6 +175,51 @@ Richie:
 - Blocking: Final touch ups to ui
 
 
+## 19/11/2024
+
+Sprint Leader: Gareth
+
+Demo
+
+Tasks
+- Kyle and ritish to do deep dives into all functionalities
+  - Test all edge cases and all user requirements and make sure everything works
+  - Write down all visual or functional bugs
+  - Write down any spot that is missing a helpful or user expected functionality
+  - For next tuesday
+- Devyn to fix UI bugs on smaller screens and start admin screens
+- Gareth to deep test and fix deletion bugs
+- Caly to complete unit testing. Then will finish user story tests then will add edge case tests/failure tests
+
+Gareth:
+- Complete: UML, bug fixes
+- To do: Test and fix deletion in database
+- Blocking:
+
+Devyn:
+- Complete: Mockup, bug fixes
+- To do: UI visuals on small screens and admin
+- Blocking:
+
+Kyle:
+- Complete: Testing for Part 1
+- To do: Full manual and edge case testing of all current functionality
+- Blocking:
+
+Ritish:
+- Complete: Testing for Part 1
+- To do: Full manual and edge case testing of all current functionality
+- Blocking:
+
+Caly:
+- Complete: Testing for Part 1
+- To do: Finish Unit test then start on User Story tests
+- Blocking:
+
+Richie:
+- Complete:
+- To do:
+- Blocking:
 
 
 ## TEMPLATE
