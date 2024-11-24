@@ -193,12 +193,12 @@ Tasks
 
 Gareth:
 - Complete: UML, bug fixes
-- To do: Test and fix deletion in database
+- To do: Test and fix deletion in database, Notifications
 - Blocking:
 
 Devyn:
 - Complete: Mockup, bug fixes
-- To do: UI visuals on small screens and admin
+- To do: UI adaptability and admin functionality
 - Blocking:
 
 Kyle:
@@ -223,7 +223,30 @@ Richie:
 
 
 Demo Notes:
-- create out-of-app notifications
+- create android notifications
+- improve user profile view (divs for bio look bad)
+- change “waitlist, status, enrolled” status bar (should look different from clickable chips)
+- fix phone number text so it lines up correctly
+- visual bug with notification list item: clipped text at the bottom
+
+To Fix:
+- ensure all views adapt well to phone size
+- fix map functionality on phone
+- ensure buttons don't move with keyboard
+- avoid keyboard covering textbox when typing?
+- pagination
+- change primary colors & replace android icons
+- move signup activity code to fragment class
+- display all event attributes such as capacity to organizer
+- 3rd organizer event tab to replace lottery popup?
+- fix and test deletion in database
+
+To Do:
+- all admin
+- organizer send notifications
+- organizer view entrant profiles?
+
+
 
 
 ## TEMPLATE
