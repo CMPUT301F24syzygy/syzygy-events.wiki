@@ -228,23 +228,30 @@ Demo Notes:
 - change “waitlist, status, enrolled” status bar (should look different from clickable chips)
 - fix phone number text so it lines up correctly
 - visual bug with notification list item: clipped text at the bottom
+- change calendar icon to list icon for events lists
 
-To Fix:
+
+This week:
+- apply all demo feedback
 - ensure all views adapt well to phone size
-- fix map functionality on phone
 - ensure buttons don't move with keyboard
-- avoid keyboard covering textbox when typing?
-- pagination
-- change primary colors & replace android icons
-- move signup activity code to fragment class
+- avoid keyboard covering textbox when typing
 - display all event attributes such as capacity to organizer
 - 3rd organizer event tab to replace lottery popup?
+- move signup activity code to a fragment
+- fix or remove select location map functionality on phone
+- implement 'finalized' state for event
 - fix and test deletion in database
 
-To Do:
-- all admin
-- organizer send notifications
-- organizer view entrant profiles?
+Next Week:
+- admin icons
+- ui for admin "remove" user stories
+- ui for organizer to send custom notifications
+- pagination
+- add entrant profile view for organizers (or at least display contact info)
+- make any changes required after prof answers clarification questions
+- update wiki
+- change primary colors & replace android icons
 
 
 
