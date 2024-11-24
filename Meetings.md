@@ -229,6 +229,7 @@ Demo Notes:
 - fix phone number text so it lines up correctly
 - visual bug with notification list item: clipped text at the bottom
 - change calendar icon to list icon for events lists
+- add date format validation
 
 
 This week:
