@@ -228,8 +228,7 @@ Demo Notes:
 - change “waitlist, status, enrolled” status bar (should look different from clickable chips)
 - fix phone number text so it lines up correctly -
 - visual bug with notification list item: clipped text at the bottom - 
-- change calendar icon to list icon for events lists
-- add date format validation
+- add some date format validation -
 
 
 This week:
@@ -251,6 +250,7 @@ Next Week:
 - make any changes required after prof answers clarification questions
 - update wiki
 - change primary colors & replace android icons
+- change calendar icon to list icon for events lists
 
 
 
