@@ -225,33 +225,27 @@ Richie:
 Demo Notes:
 - create android notifications
 - improve user profile view (divs for bio look bad) -
-- change “waitlist, status, enrolled” status bar (should look different from clickable chips)
+- change “waitlist, status, enrolled” status bar (should look different from clickable chips) -
 - fix phone number text so it lines up correctly -
 - visual bug with notification list item: clipped text at the bottom - 
 - add some date format validation -
 
 
-This week:
-- apply all demo feedback
+Other Notes:
 - ensure all views adapt well to phone size
-- ensure buttons don't move with keyboard
-- avoid keyboard covering textbox when typing
-- display all event attributes such as capacity to organizer
-- 3rd organizer event tab to replace lottery popup?
+- ensure buttons don't move with keyboard & avoid keyboard covering textbox when typing
+- display all event attributes & lottery info to organizer in actions tab
 - fix or remove select location map functionality on phone
 - implement 'finalized' state for event
 - fix and test deletion in database
 
 Next Week:
-- ui for admin "remove" user stories
-- ui for organizer to send custom notifications -
-- pagination
 - add entrant profile view for organizers (or at least display contact info)
 - make any changes required after prof answers clarification questions
 - update wiki
 - change primary colors & replace android icons
-- change calendar icon to list icon for events lists
-
+- improve icons and verbiage
+- pagination
 
 
 
