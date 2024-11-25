@@ -238,6 +238,7 @@ Other Notes:
 - fix or remove select location map functionality on phone
 - implement 'finalized' state for event
 - fix and test deletion in database
+- profile icon appearance in admin bug
 
 Next Week:
 - add entrant profile view for organizers (or at least display contact info)
