@@ -248,36 +248,40 @@ Next Week:
 - improve icons and verbiage
 - pagination
 
+## 11/26/2024
 
+Sprint leader: Gareth
 
-## TEMPLATE
+Last meeting before deadline.
+Everybody to finish up and complete task
+On tract to complete with time to spare.
 
 Gareth:
-- Complete:
-- To do:
+- Complete: Notifications
+- To do: Fix deletion and debug, UML
 - Blocking:
 
 Devyn:
-- Complete:
-- To do:
+- Complete: UI adaptability
+- To do: Finish admin functionality, bug test
 - Blocking:
 
 Kyle:
-- Complete:
-- To do:
-- Blocking:
+- Complete: Most of manual testing
+- To do: Finish manual testing and test admin
+- Blocking: Gareth and Devyn finish admin
 
 Ritish:
-- Complete:
-- To do:
-- Blocking:
+- Complete: Most of manual testing
+- To do: Finish manual testing, test admin
+- Blocking: Gareth and Devyn finish admin
 
 Caly:
-- Complete:
-- To do:
+- Complete: Model tests
+- To do: Unit tests
 - Blocking:
 
 Richie:
 - Complete:
-- To do:
+- To do: UI mockup, Test through all user stories
 - Blocking:
