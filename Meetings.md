@@ -175,7 +175,7 @@ Richie:
 - Blocking: Final touch ups to ui
 
 
-## 19/11/2024
+## 11/19/2024
 
 Sprint Leader: Gareth
 
