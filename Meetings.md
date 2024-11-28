@@ -224,20 +224,15 @@ Richie:
 
 Demo Notes:
 - create android notifications
-- improve user profile view (divs for bio look bad) -
-- change “waitlist, status, enrolled” status bar (should look different from clickable chips) -
-- fix phone number text so it lines up correctly -
-- visual bug with notification list item: clipped text at the bottom - 
-- add some date format validation -
-
+- improve user profile view (divs for bio look bad)
+- change “waitlist, status, enrolled” status bar (should look different from clickable chips)
+- fix phone number text so it lines up correctly
+- visual bug with notification list item: clipped text at the bottom
+- add some date format validation
+- ensure keyboard doesn't mess with view
 
 Other Notes:
 - ensure all views adapt well to phone size
-- ensure buttons don't move with keyboard & avoid keyboard covering textbox when typing
-- display all event attributes & lottery info to organizer in actions tab
-- fix or remove select location map functionality on phone
-- implement 'finalized' state for event
-- fix and test deletion in database
 - profile icon appearance in admin bug
 
 Next Week:
@@ -246,7 +241,6 @@ Next Week:
 - update wiki
 - change primary colors & replace android icons
 - improve icons and verbiage
-- pagination
 
 ## 11/26/2024
 
