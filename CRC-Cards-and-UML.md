@@ -2,7 +2,7 @@
 
 Please find the uml `.uxf` file [here](https://github.com/CMPUT301F24syzygy/syzygy-events/blob/main/doc/uml.uxf)
 
-![image](https://github.com/user-attachments/assets/205be318-f1a4-4012-946d-f27f47682dcb)
+![image](https://github.com/user-attachments/assets/54761f94-b87b-44f8-a891-7c59e584ffb8)
 
 
 # Model Classes
