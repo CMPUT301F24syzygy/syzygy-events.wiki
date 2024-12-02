@@ -9,7 +9,7 @@ In the presented menu, user will only see the activities that are available to t
 
 |Only Entrant|Only Entrant and Organizer|Only Entrant and Admin|All Activities|
 |--|--|--|--|
-|<img width="353" alt="1 z-changeacc" src="https://github.com/user-attachments/assets/955752d0-5461-4c8d-a649-c1798c075676">|<img width="350" alt="c" src="https://github.com/user-attachments/assets/4901b3d0-62f6-481e-b071-2844f14bce6b">|<img width="351" alt="Screen Shot 2024-10-15 at 3 12 01 PM" src="https://github.com/user-attachments/assets/bd6cb231-a925-4b11-857c-36adc5f384df">|<img width="351" alt="Screen Shot 2024-10-15 at 3 12 01 PM" src="https://github.com/user-attachments/assets/5200f4ec-41f0-48ae-a1d6-e425245d808f">|
+|<img width="353" alt="1 z-changeacc" src="https://github.com/user-attachments/assets/955752d0-5461-4c8d-a649-c1798c075676">|<img width="350" alt="c" src="https://github.com/user-attachments/assets/4901b3d0-62f6-481e-b071-2844f14bce6b">|<img width="351" alt="Screen Shot 2024-10-15 at 3 12 01 PM" src="https://github.com/user-attachments/assets/8a043a3a-5fc1-4c3c-ba67-f754bd960e48">|<img width="351" alt="Screen Shot 2024-10-15 at 3 12 01 PM" src="https://github.com/user-attachments/assets/aa5cc357-0742-4eed-9d12-5c9d5f1db936">|
 
 ## Gaining Permissions
 
@@ -26,7 +26,7 @@ To access the organization activity, the user must create a facility. To do this
 
 Upon filling out the fields and clicking save, the user will be directed to the [Organization Facility Profile](#facility-profile). Their activity menu will then have the organization activity available under the facility's name.
 
-<img width="350" alt="c" src="https://github.com/user-attachments/assets/4901b3d0-62f6-481e-b071-2844f14bce6b">
+<img width="350" alt="c" src="https://github.com/user-attachments/assets/8a120c1a-b84a-4f3a-9ce2-09a410326a7e">
 
 ### Admin
 
@@ -49,9 +49,9 @@ Each activity contains multiple different tabs which can be cycled through using
 
 |<img width="353" alt="1 a-signup" src="https://github.com/user-attachments/assets/0831e701-72cb-4255-8f37-7bc68ba84611">|
 |:--:|
-|<h3>Facility Profile</h3><p>The user icon navigates to the Facility Profile. Alongside the facility's location and information, this tab contains the ability for the user to edit the profile and profile image</p><img width="349" alt="b" src="https://github.com/user-attachments/assets/c3651057-c4dd-4450-b6b0-ef6b274ec188"><img width="348" alt="d" src="https://github.com/user-attachments/assets/968544a6-1afd-477a-a13b-a49fa2812598">|
-|<h3>Facility Events</h3><p>The calendar icon navigates to the facility's events. This list displays all events that were created under this facility. Each list item will navigate the user to the respective event profile which contains all associated users and buttons to invite/remove/notify users.</p><img width="357" alt="e" src="https://github.com/user-attachments/assets/b35b3556-8a7e-44e9-b6c0-16405ed38acc"><img width="354" alt="g" src="https://github.com/user-attachments/assets/122971d5-cecc-4d7a-9e5f-187d55316503"><img width="352" alt="f" src="https://github.com/user-attachments/assets/c718cac4-0395-463c-9103-0661a575e336">|
-|<h3>Create Event</h3><p>The plus icon to the Create Event tab. This allows the user to create a new event under the facility</p><img width="358" alt="y" src="https://github.com/user-attachments/assets/73038ca3-dc2f-491e-aa0b-72a475c46cec">|
+|<h3>Facility Profile</h3><p>The user icon navigates to the Facility Profile. Alongside the facility's location and information, this tab contains the ability for the user to edit the profile and profile image</p><img width="349" alt="b" src="https://github.com/user-attachments/assets/8a120c1a-b84a-4f3a-9ce2-09a410326a7e"><img width="348" alt="d" src="https://github.com/user-attachments/assets/7c7360b4-8be4-4b96-8f6c-0ab20a429e6f">|
+|<h3>Facility Events</h3><p>The calendar icon navigates to the facility's events. This list displays all events that were created under this facility. Each list item will navigate the user to the respective event profile which contains all associated users and buttons to invite/remove/notify users.</p><img width="357" alt="e" src="https://github.com/user-attachments/assets/b35b3556-8a7e-44e9-b6c0-16405ed38acc"><img width="354" alt="g" src="https://github.com/user-attachments/assets/c840372a-3e74-4d3d-92c0-d1e6ff977e8a"><img width="352" alt="f" src="https://github.com/user-attachments/assets/8e449022-b9b4-44b2-89ad-6abc6a89c78e">|
+|<h3>Create Event</h3><p>The plus icon to the Create Event tab. This allows the user to create a new event under the facility</p><img width="358" alt="y" src="https://github.com/user-attachments/assets/613c05f6-5d9a-4db7-b6a8-1435a7198e44"><img width="358" alt="y" src="https://github.com/user-attachments/assets/445b3093-b5d5-4392-81d3-02376a781b67">|
 
 ## Admin
 
