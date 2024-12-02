@@ -218,8 +218,8 @@ Caly:
 
 Richie:
 - Complete:
-- To do:
-- Blocking:
+- To do: General Testing
+- Blocking: Admin completion
 
 
 Demo Notes:
