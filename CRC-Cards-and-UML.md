@@ -306,6 +306,15 @@ Please find the uml `.uxf` file [here](https://github.com/CMPUT301F24syzygy/syzy
 |Displays the current information|
 |Saves changes on submit|
 
+### SignupFacilitySecondaryFragment
+|Responsibilities|Collaborators|
+|--|--|
+|Allows the user to create a facility|EntrantActivity
+|Validates information before creating|Facility
+|Displays validation errors|
+|Allows the user to upload an image|
+|Creates the event and navigates to the Organizer Activity|
+
 ## Organizer
 
 ### OrganizerFacilityFragment
@@ -367,52 +376,68 @@ Please find the uml `.uxf` file [here](https://github.com/CMPUT301F24syzygy/syzy
 
 ## Admin
 
-### Admin
+### AdminProfilesFragment
 |Responsibilities|Collaborators|
 |--|--|
-||AdminActivity
+|Displays all user profiles|AdminActivity
+|Allows the user to browse through profile|AdminProfilesAdapter
+|Navigates to the profile page for a selected user|DatabaseLoadInfQuery
 
-### Admin
+### AdminProfilesAdapter
 |Responsibilities|Collaborators|
 |--|--|
-||AdminActivity
+|Displays a user as a list card|AdminProfilesFragment
+||User
 
-### Admin
+### AdminProfileFragment
 |Responsibilities|Collaborators|
 |--|--|
-||AdminActivity
+|Displays information about a given user|AdminActivity
+|Displays the user profile image|User
+|Allows the admin to navigate to the user's facility|Facility
+|Allows the admin to delete the user|
 
-### Admin
+### AdminEventsFragment
 |Responsibilities|Collaborators|
 |--|--|
-||AdminActivity
+|Displays all events|AdminActivity
+|Allows the admin to browse through events|AdminEventsAdapter
+|Navigates to the event page of a selected event|DatabaseLoadInfQuery
 
-### Admin
+### AdminEventsAdapter
 |Responsibilities|Collaborators|
 |--|--|
-||AdminActivity
+|Displays the event as a list card|AdminEventsFragment
+||Event
 
-### Admin
+### AdminEventFragment
 |Responsibilities|Collaborators|
 |--|--|
-||AdminActivity
+|Displays information about a given event|AdminActivity
+|Displays the event poster image|Event
+|Displays the event QR code|Facility
+|Allows the admin to remove the QR code|
+|Allows the admin to navigate to the event's facility|
+|Allows the admin to delete the event|
 
-### Admin
+### AdminFacilityFragment
 |Responsibilities|Collaborators|
 |--|--|
-||AdminActivity
+|Displays information about a given facility|AdminActivity
+|Displays the facility's profile image|Facility
+|Allows the admin to delete the facility|
 
-### Admin
+### AdminImagesFragment
 |Responsibilities|Collaborators|
 |--|--|
-||AdminActivity
+|Displays all images uploaded to the app|AdminActivity
+|Allows the admin to browse through images|AdminImagesAdapter
+|Displays the image in a bigger view on click|DatabaseLoadInfQuery
+|Allows the admin to delete a selected image|Image
 
-### Admin
+### AdminImagesAdapter
 |Responsibilities|Collaborators|
 |--|--|
-||AdminActivity
+|Displays the image and location details as a list card|AdminImagesFragment
+||Image
 
-### Admin
-|Responsibilities|Collaborators|
-|--|--|
-||AdminActivity
