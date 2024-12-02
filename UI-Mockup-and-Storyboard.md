@@ -250,21 +250,18 @@ For the non-editable version, click [here](https://www.figma.com/proto/VtjTDRCn1
 8![Screenshot_20241202_132537](https://github.com/user-attachments/assets/1528d747-9131-4beb-ab02-d691d0a7839c)
 7![Screenshot_20241202_132608](https://github.com/user-attachments/assets/84b5ec9c-fcc3-41b5-bcda-af2f4872c044)
 
-6![Screenshot_20241202_132547](h
+6![Screenshot_20241202_132547](https://github.com/user-attachments/assets/3a88977a-aabb-4988-a68c-a11622e8c32a)
 5![Screenshot_20241202_132701](https://github.com/user-attachments/assets/1264cdcf-59d6-4a11-8344-08ddbfb111dd)
-ttps://github.com/user-attachments/assets/3a88977a-aabb-4988-a68c-a11622e8c32a)
 4![Screenshot_20241202_132723](https://github.com/user-attachments/assets/d8b4bb12-1b8b-4500-a53e-d20baa6addc4)
 
 3![Screenshot_20241202_133005](https://github.com/user-attachments/assets/81977f47-e899-4b7d-8c05-f726242cdd74)
 2![Screenshot_20241202_133047](https://github.com/user-attachments/assets/f932512f-7850-4a87-b671-920bcdac431c)
-1![Screenshot_20241202_114722](https://github.com/user-a
+1![Screenshot_20241202_114722](https://github.com/user-attachments/assets/8b44b79e-4564-4615-91b7-9043cfa55d39)
 z![Screenshot_20241202_114851](https://github.com/user-attachments/assets/10f978a1-ba34-4a7c-aefb-d4593723a739)
-ttachments/assets/8b44b79e-4564-4615-91b7-9043cfa55d39)
 y![Screenshot_20241202_115134](https://github.com/user-attachments/assets/d687f1b0-eb89-4305-9cf6-9fa556d54c62)
 x![Screenshot_20241202_115204](https://github.com/user-attachments/assets/de833684-c4d3-4dde-9a52-cf4d89f8cd47)
-w![Screenshot_20241202_115706](https://github.com/us
+w![Screenshot_20241202_115706](https://github.com/user-attachments/assets/2c2b4b17-e3db-4d89-ba99-e58f7f7c2b48)
 v![Screenshot_20241202_115727](https://github.com/user-attachments/assets/5c2720cd-1496-45bf-ac2e-0df3ba97a85d)
-er-attachments/assets/2c2b4b17-e3db-4d89-ba99-e58f7f7c2b48)
 u![Screenshot_20241202_115740](https://github.com/user-attachments/assets/9d45db1c-5d73-41a7-996d-f4b5e4334c2b)
 t![Screenshot_20241202_115759](https://github.com/user-attachments/assets/9acbeb53-4ad7-452e-a242-c2aa488d4255)
 s![Screenshot_20241202_115828](https://github.com/user-attachments/assets/adfc1386-d27c-4725-88a7-03193901497f)
@@ -284,9 +281,8 @@ i![Screenshot_20241202_131519](https://github.com/user-attachments/assets/445b30
 h![Screenshot_20241202_134639](https://github.com/user-attachments/assets/c840372a-3e74-4d3d-92c0-d1e6ff977e8a)
 
 g![Screenshot_20241202_131558](https://github.com/user-attachments/assets/01be4dd0-081f-4af7-9370-0428c30ee11e)
-f![Screenshot_20241202_131620](https://githu
+f![Screenshot_20241202_131620](https://github.com/user-attachments/assets/2d6ba506-d059-4d07-bbce-da6f3e727c7e)
 e![Screenshot_20241202_132108](https://github.com/user-attachments/assets/8e449022-b9b4-44b2-89ad-6abc6a89c78e)
-b.com/user-attachments/assets/2d6ba506-d059-4d07-bbce-da6f3e727c7e)
 d![Screenshot_20241202_144848](https://github.com/user-attachments/assets/b548e75a-b283-41e6-999f-8704325d9ea2)
 
 
