@@ -22,7 +22,7 @@ To access the entrant activity, the user just needs to create an account. Any us
 To access the organization activity, the user must create a facility. To do this the user must click on their profile in the top right and then click on `Add Facility`. This will direct the user to the Create Facility tab.
 
 <img width="353" alt="1 z-changeacc" src="https://github.com/user-attachments/assets/955752d0-5461-4c8d-a649-c1798c075676">
-<img width="350" alt="a" src="https://github.com/user-attachments/assets/36bcacd0-af19-42c8-b0df-31d1b8d31d9c">
+<img width="350" alt="a" src="https://github.com/user-attachments/assets/7c7360b4-8be4-4b96-8f6c-0ab20a429e6f">
 
 Upon filling out the fields and clicking save, the user will be directed to the [Organization Facility Profile](#facility-profile). Their activity menu will then have the organization activity available under the facility's name.
 
@@ -67,11 +67,11 @@ Each activity contains multiple different tabs which can be cycled through using
 
 When opening the app, the database will be querried for an account with a matching device ID. If found the, user will be brought to the [Entrant User Profile](#user-profile) and be signed into that account for the duration of the app.
 
-<img width="351" alt="1 b-profiletab" src="https://github.com/user-attachments/assets/22f9b823-71ac-454e-903c-447aac99f1a4">
+<img width="351" alt="1 b-profiletab" src="https://github.com/user-attachments/assets/8b44b79e-4564-4615-91b7-9043cfa55d39">
 
 If there is no associated account, the user will be brought to a signup page. This page includes all fields to create a new account. The user cannot navigate to any other page until they have created an account. 
 
-<img width="353" alt="1 a-signup" src="https://github.com/user-attachments/assets/57d42516-4641-4470-a33e-17df93be116a">
+<img width="353" alt="1 a-signup" src="https://github.com/user-attachments/assets/b548e75a-b283-41e6-999f-8704325d9ea2">
 
 Once signed-up, the user will be directed to the [Entrant User Profile](#user-profile) where they can then navigate to other activities and tabs.
 
