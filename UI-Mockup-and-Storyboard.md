@@ -212,12 +212,11 @@ t="Screen Shot 2024-11-08 at 7 10 15 PM" src="https://github.com/user-attachment
 
 ### 02.07.03 
 
-(not part 3)
 <img width="1469" alt="Screen Shot 2024-10-15 at 2 58 34 PM" src="https://github.com/user-attachments/assets/98504fe9-4b13-414d-97cd-dd354b5858db">
 
 
 
-## Admin (plan)
+## Admin
 
 ### 03.01.01
 
@@ -252,6 +251,6 @@ t="Screen Shot 2024-11-08 at 7 10 15 PM" src="https://github.com/user-attachment
 # Figma
 Click [here](https://www.figma.com/design/VtjTDRCn1otyKSfJV09kM4/301-Mock-up?node-id=69-4244&node-type=canvas&t=WCBl0fdj5JUX0rBZ-0) to access the editable version of the figma. This version contains the proposed Storyboard and layout of the project. Actions are defined between buttons, so use actions to see how navigation occurs between different layouts. All content is contained in the "No Login" file.
 
-For the non-editable version, Click [here](https://www.figma.com/proto/VtjTDRCn1otyKSfJV09kM4/301-Mock-up?node-id=69-4244&t=7QlETzdarHQzRKIW-1).
+For the non-editable version, Click [here](https://www.figma.com/proto/VtjTDRCn1otyKSfJV09kM4/301-Mock-up?node-id=69-4244&t=7QlETzdarHQzRKIW-1). Navigate between flows to view with/without admin.
 
 
