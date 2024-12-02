@@ -83,13 +83,9 @@ All views, excluding those that can be directly navigated to from the [navigatio
 
 All changes will be automatically applied to the database. For changes that need to be saved (like profile editing or creation), the database will be updated upon save. All items (events, facilities, images, notifications, user profiles) will be updated automatically when the database is modified and all changes will be reflected on the app immediately; all lists of items will automatically reflect the changes too. In the case of overlapping modifications (e.g. a user open the Edit Profile tab, the profile is then changed in the database, then the user saves their changes on the tab), the modification which occurs last will be taken.
 
-### Story Board (Halfway Point)
-## **Entrant:**
-<img width="1401" alt="Screen Shot 2024-11-08 at 6 53 17 PM" src="https://github.com/user-attachments/assets/ba171509-7644-49d2-8b76-3b26f12241ee">
+### Story Board
 
-
-## **Organizer:**
-<img width="981" alt="Screen Shot 2024-11-08 at 6 01 50 PM" src="https://github.com/user-attachments/assets/ba017a6b-6f8d-41d5-86b4-befe1f791773">
+![Untitled drawing-10](https://github.com/user-attachments/assets/f98131ff-b3d3-48c5-afcd-c0f78304b43d)
 
 
 # User Stories
