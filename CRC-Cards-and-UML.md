@@ -157,7 +157,6 @@ Please find the uml `.uxf` file [here](https://github.com/CMPUT301F24syzygy/syzy
 
 # Activities
 
-
 ### SyzygyApplication
 |Responsibilities|Collaborators|
 |--|--|
@@ -175,7 +174,7 @@ Please find the uml `.uxf` file [here](https://github.com/CMPUT301F24syzygy/syzy
 |Updates a menu list with the available activities|
 |Notifies the activity with a request to change fragments|
 
-### SyzygyApplication
+### SyzygyActivity
 |Responsibilities|Collaborators|
 |--|--|
 |Superclass of all activities used by the application|SignupAcitivity
