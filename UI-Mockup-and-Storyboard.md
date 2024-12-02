@@ -145,11 +145,6 @@ All changes will be automatically applied to the database. For changes that need
 <img width="1450" alt="Screen Shot 2024-10-15 at 2 39 49 PM" src="https://github.com/user-attachments/assets/2c01e7df-3754-4294-b3df-00ed3edc9b49">
 
 ## Organizer
-<img width="1442" alt="Screen Shot 2024-10-15 at 3 52 08 PM" src="https://github.com/user-attachments/assets/56e26163-a418-47cc-a3fc-3e5748b5ed5a">
-<img width="1442" alt="Screen Shot 2024-10-15 at 3 51 53 PM" src="https://github.com/user-attachments/assets/8f99a4f3-1994-4f94-92a4-e1b7ff673b59">
-<img width="1442" alt="Screen Shot 2024-10-15 at 3 51 46 PM" src="https://github.com/user-attachments/assets/37c7a724-d1f4-4017-86c8-776a27f1185b">
-<img width="1458" alt="Screen Shot 2024-10-15 at 3 51 38 PM" src="https://github.com/user-attachments/assets/5fb56202-1d3b-4dbf-af24-4e139a0e9af7">
-
 
 ### 02.01.01
 
@@ -177,7 +172,10 @@ All changes will be automatically applied to the database. For changes that need
 
 ### 02.04.02
 
-<img width="1407" alt="Screen Shot 2024-11-08 at 7 10 15 PM" src="https://github.com/user-attachments/assets/d9e8977e-8b87-44b1-91f3-3f78f7c74506">
+<img width="1407" al
+t="Screen Shot 2024-11-08 at 7 10 15 PM" src="https://github.com/user-attachments/assets/d9e8977e-8b87-44b1-91f3-3f78f7c74506">
+
+<img width="1357" alt="Screen Shot 2024-12-02 at 3 57 09 PM" src="https://github.com/user-attachments/assets/e92c4fc9-8ae1-43b4-a786-1f666eb171b7">
 
 
 ### 02.05.01
@@ -187,6 +185,9 @@ All changes will be automatically applied to the database. For changes that need
 ### 02.05.03
 
 <img width="1406" alt="Screen Shot 2024-11-08 at 7 16 48 PM" src="https://github.com/user-attachments/assets/9eb1f476-5841-4c37-88b8-ac8f91311eb8">
+<img width="1458" alt="Screen Shot 2024-12-02 at 3 55 57 PM" src="https://github.com/user-attachments/assets/80e71dbf-c154-4e60-8e50-d320953ef9a3">
+
+
 
 
 ### 02.06.01
@@ -200,6 +201,9 @@ All changes will be automatically applied to the database. For changes that need
 ### 02.06.04
 
 <img width="1396" alt="Screen Shot 2024-11-08 at 7 01 18 PM" src="https://github.com/user-attachments/assets/8d6281b1-69e6-49c7-a035-ae27c3432c69">
+
+<img width="1361" alt="Screen Shot 2024-12-02 at 3 52 19 PM" src="https://github.com/user-attachments/assets/6df18fa1-cef5-433a-9faf-53b6aaa325a8">
+
 
 
 ### 02.07.01
