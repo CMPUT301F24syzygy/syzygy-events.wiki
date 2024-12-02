@@ -251,7 +251,3 @@ Click [here](https://www.figma.com/design/VtjTDRCn1otyKSfJV09kM4/301-Mock-up?nod
 For the non-editable version, Click [here](https://www.figma.com/proto/VtjTDRCn1otyKSfJV09kM4/301-Mock-up?node-id=69-4244&t=7QlETzdarHQzRKIW-1).
 
 
-![Screenshot_20241202_152430](https://github.com/user-attachments/assets/4966f03d-618a-4329-b6c3-76d6198b7da2)
-![Screenshot_20241202_152535](https://github.com/user-attachments/assets/c7d7da85-fffe-4744-9ab6-830762b8ce07)
-
-
