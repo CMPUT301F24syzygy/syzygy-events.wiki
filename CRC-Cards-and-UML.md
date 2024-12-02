@@ -233,143 +233,186 @@ Please find the uml `.uxf` file [here](https://github.com/CMPUT301F24syzygy/syzy
 |--|--|
 |Displays the loading bar upon initialization of the app|
 
+### QrCaptureActivity
+|Responsibilities|Collaborators|
+|--|--|
+|Opens the camera and scans a QR||
+
 # Fragments
 
-### UserProfile
+## Entrant
+
+### EntrantQrFragment
 |Responsibilities|Collaborators|
 |--|--|
-|Displays the user profile information|User
-|Displays the user profile image|NavigationBar
-|Knows if the user can edit the profile|UserProfileEdit
-|Knows if the user can delete the profile|
+|Allows the user to open the camera and scan a qr|QrCaptureActivity|
+|Navigates the user to the event if a qr is scanned|EntrantActivity|
 
-### UserProfileEdit
+### EntrantProfileFragment
 |Responsibilities|Collaborators|
 |--|--|
-|Handles the fields required to edit and create a user account|User
-|Validates the required fields|NavigationBar
-|Updates the profile|UserProfile
-||ImageSelector
+|Displays the details of the users profile|EntrantActivity
+|Displays the users profile image|User
+|Allows the user to navigate to the edit page|
 
-### ImageSelector
+### EntrantNotificationsFragment
 |Responsibilities|Collaborators|
 |--|--|
-|Accesses the system files to allow the user to select a photo|Image
-|Displays the currently selected photo|NavigationBar
+|Displays all notifications which the users has received|EntrantActivity
+|Allows the user to browse through their notifications|Notification
+|Allows the user to view more information for any notification|DatabaseInfLoadQuery
+|Updates with new notifications automatically|EntrantNotificationsAdapter
 
-### FacilityProfile
+### EntrantNotificationsAdapter
 |Responsibilities|Collaborators|
 |--|--|
-|Displays the facility profile information|Facility
-|Displays the facility profile image|Image
-|Displays a map of the facility location|NavigationBar
-|Knows if the user can edit the facility|FacilityProfileEdit
-|Knows if the user can delete the facility|
+|Displays a notification as a small list card|EntrantNotificationsFragment
+||Notification
 
-### FacilityProfileEdit
+### EntrantFacilityPageFragment
 |Responsibilities|Collaborators|
 |--|--|
-|Handles the fields required to create and edit a facility|Image
-|Validates the required fields|Facility
-|Updates the profile|NavigationBar
-||FacilityProfile
-||ImageSelector
+|Displays information about a given facility|EntrantActivity
+|Displays the facility's profile image|Facility
+|Shows the user where the facility is located on a map|Event
 
-### EventProfile
+### EntrantEventsFragment
 |Responsibilities|Collaborators|
 |--|--|
-|Displays the event information|Image
-|Displays the event poster|Event
-|Knows if the user can view/modify the list of users attached to the event|User
-|Knows if the user can edit the event|NavigationBar
-|Displays a list of users who are attached to the event|EventProfileEdit
-|Displays the statuses of users who are attached to the event|SendNotification
-|Allows for the user to select attached users to remove or invite|
-|Handles the buttons and dialogs which interact with the lottery system|     
-|Displays the QR code|
+|Displays all events that the user is associated with|EntrantActivity
+|Allows the user to browse through events|Event
+|Allows the user to navigate to a given event|DatabaseInfLoadQuery
+||EntrantEventsAdapter
 
-### EventProfileEdit
+### EntrantEventsAdapter
+|Displays an event as a small list card|EntrantNotificationsFragment
+||EventAssocation
+
+### EntrantEventPageFragment
 |Responsibilities|Collaborators|
 |--|--|
-|Handles the fields required to create and edit an event|Event
-|Validates the required fields|Image
-|Updates the event|NavigationBar
-||EventProfile
-||ImageSelector
-
-### MyEntrantEvents
-|Responsibilities|Collaborators|
-|--|--|
-|Knows which events the user is signed-up or on the waitlist for|Event
-|Displays a list of attached events to the user|NavigationBar
-|Handles navigation to the respective event on button click|EventProfile
-|Handles the search bar|
-|Can filter the displayed list based on a text like search|
-
-### MyFacilityEvents
-|Responsibilities|Collaborators|
-|--|--|
-|Knows which events have been created by the facility under the user|Facility
-|Displays a list of facility's events to the user|NavigationBar
-|Handles navigation to the respective event on button click|FacilityProfile
-|Handles the search bar|
-|Can filter the displayed list based on a text like search|
-
-### MyNotifications
-|Responsibilities|Collaborators|
-|--|--|
-|Knows which notifications have been sent to the user|Notification
-|Displays the list of notifications|NavigationBar
-|Can display the contents of a single notification in a dialog|
-|Knows how many notifications are unread|
-|Displays the number of notifications that are unread|
-|Orders the list of notifications by time sent|
-
-### SendNotification
-|Responsibilities|Collaborators|
-|--|--|
-|Handles the fields required to send a notification|Notification
-|Validates the required fields|NavigationBar
-|Updates the database|
-
-### QRScan
-|Responsibilities|Collaborators|
-|--|--|
-|Handles the QR scan|EventProfile
-|Can identify a QR code using the system camera|NavigationBar
-|Knows which event to link to from the QR code|
-|Navigates the user to the QR code upon detection|
-|Alerts the user if the QR code is invalid|
-
-### ProfileBrowse
-|Responsibilities|Collaborators|
-|--|--|
-|Knows all the profiles in the database|User
-|Displays all the profiles as a list to the user|NavigationBar
-|Handles navigation to the respective profile on button click|
-|Handles the search bar|
-|Can filter the displayed list based on a text like search|
-
-### EventBrowse
-|Responsibilities|Collaborators|
-|--|--|
-|Knows all the events in the database|Event
-|Displays all the events as a list to the user|NavigationBar
-|Handles navigation to the respective event profile on button click|
-|Handles the search bar|
-|Can filter the displayed list based on a text like search|
-
-### ImageBrowse
-|Responsibilities|Collaborators|
-|--|--|
-|Knows all the images in the database|Image
-|Displays all the images as a list to the user|NavigationBar
-|Knows where which profile the images are attached to|
-|Displays the respective location for each image|
-|Displays the respective image on click|
-|Allows the user to delete an image from the database|
-|Handles the search bar|
-|Can filter the displayed list based on a text like search|
-
-
+|Displays information about an event|EntrantActivity
+|Knows the status of the user within the event|Event
+|Knows if which status (registration/closed) the event is in|EventAssociation
+|Allows the user to switch between statuses|
+|Displays the event poster|
+|Displays a link to view the event|
  
+### EntrantEditProfileFragment
+|Responsibilities|Collaborators|
+|--|--|
+|Allows the user to edit their profile|EntrantActivity
+|Allows the user to edit their profile image|User
+|Displays the current information|
+|Saves changes on submit|
+
+## Organizer
+
+### OrganizerFacilityFragment
+|Responsibilities|Collaborators|
+|--|--|
+|Displays information about the user's facility|OrganizerAcitivty
+|Displays the user's facility's profile image|Facility
+|Allows the user to navigate to the edit facility page|
+
+### OrganizerEventsFragment
+|Responsibilities|Collaborators|
+|--|--|
+|Displays all events that the user has created with this facility|OrganizerActivity
+|Allows the user to browse through events|DatabaseInfLoadQuery
+|Navigates to the event page for a given event|OrganizerEventsAdapter
+
+### OrganizerEventsAdapter
+|Responsibilities|Collaborators|
+|--|--|
+|Displays an event as a list card|OrganizerEventsFragment
+||Event
+
+### OrganizerEditFacilityFragment
+|Responsibilities|Collaborators|
+|--|--|
+|Allows the user to edit their facility profile|OrganizerAcitivty
+|Allows the user to edit the profile image|Facility
+|Displays the current information|
+|Saves changes on submit|
+
+### OrganizerCreateEventFragment
+|Responsibilities|Collaborators|
+|--|--|
+|Allows the user to create an event|OrganizerAcitivty
+|Allows the user to upload an image for the event|Event
+|Validates the information given before submitting|
+|Displays validation errors|
+|Creates the event and navigates to the event page|
+
+### OrganizerEventFragment
+|Responsibilities|Collaborators|
+|--|--|
+|Displays information about the given event|OrganizerAcitivty
+|Displays the event profile image|DatabaseInfLoadQuery
+|Allows the user to edit the profile image|Event
+|Displays the QR code|EventAssociations
+|Allows the user to copy the QR hash|LotteryResult
+|Displays all users associated with event|OrganizerAssociatedEntrantsAdapter
+|Allows the user to filter displayed users by status|
+|Allows the user to trigger the lottery|
+|Allows the user to cancel users who have not enrolled|
+|Displays the location of users who have signed up|
+
+### OrganizerAssociatedEntrantsAdapter
+|Responsibilities|Collaborators|
+|--|--|
+|Displays an associated user as a list card|OrganizerEventFragment
+||EventAssociation
+
+## Admin
+
+### Admin
+|Responsibilities|Collaborators|
+|--|--|
+||AdminActivity
+
+### Admin
+|Responsibilities|Collaborators|
+|--|--|
+||AdminActivity
+
+### Admin
+|Responsibilities|Collaborators|
+|--|--|
+||AdminActivity
+
+### Admin
+|Responsibilities|Collaborators|
+|--|--|
+||AdminActivity
+
+### Admin
+|Responsibilities|Collaborators|
+|--|--|
+||AdminActivity
+
+### Admin
+|Responsibilities|Collaborators|
+|--|--|
+||AdminActivity
+
+### Admin
+|Responsibilities|Collaborators|
+|--|--|
+||AdminActivity
+
+### Admin
+|Responsibilities|Collaborators|
+|--|--|
+||AdminActivity
+
+### Admin
+|Responsibilities|Collaborators|
+|--|--|
+||AdminActivity
+
+### Admin
+|Responsibilities|Collaborators|
+|--|--|
+||AdminActivity
