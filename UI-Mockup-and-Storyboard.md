@@ -172,9 +172,6 @@ All changes will be automatically applied to the database. For changes that need
 
 ### 02.04.02
 
-<img width="1407" al
-t="Screen Shot 2024-11-08 at 7 10 15 PM" src="https://github.com/user-attachments/assets/d9e8977e-8b87-44b1-91f3-3f78f7c74506">
-
 <img width="1357" alt="Screen Shot 2024-12-02 at 3 57 09 PM" src="https://github.com/user-attachments/assets/e92c4fc9-8ae1-43b4-a786-1f666eb171b7">
 
 
@@ -184,7 +181,6 @@ t="Screen Shot 2024-11-08 at 7 10 15 PM" src="https://github.com/user-attachment
 
 ### 02.05.03
 
-<img width="1406" alt="Screen Shot 2024-11-08 at 7 16 48 PM" src="https://github.com/user-attachments/assets/9eb1f476-5841-4c37-88b8-ac8f91311eb8">
 <img width="1458" alt="Screen Shot 2024-12-02 at 3 55 57 PM" src="https://github.com/user-attachments/assets/80e71dbf-c154-4e60-8e50-d320953ef9a3">
 
 
@@ -199,8 +195,6 @@ t="Screen Shot 2024-11-08 at 7 10 15 PM" src="https://github.com/user-attachment
 <img width="1474" alt="Screen Shot 2024-10-15 at 2 57 57 PM" src="https://github.com/user-attachments/assets/e551b1b0-469e-40e9-ac8a-b0f1f75d8052">
 
 ### 02.06.04
-
-<img width="1396" alt="Screen Shot 2024-11-08 at 7 01 18 PM" src="https://github.com/user-attachments/assets/8d6281b1-69e6-49c7-a035-ae27c3432c69">
 
 <img width="1361" alt="Screen Shot 2024-12-02 at 3 52 19 PM" src="https://github.com/user-attachments/assets/6df18fa1-cef5-433a-9faf-53b6aaa325a8">
 
