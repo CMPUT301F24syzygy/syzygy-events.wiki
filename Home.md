@@ -42,10 +42,3 @@ Our team is developing a mobile application that streamlines event management an
 #### For Administrators:
 - Content moderation (removing events, profiles, images)
 - System oversight and policy enforcement
-
-### Event Management
-- Events are central entities with QR codes, waitlists, and detailed information 
-- Waiting lists manage event capacity and entrant additions/removals
-
-### Facility Management
-- Facilities have profiles managed by organizers that contain information for events 
