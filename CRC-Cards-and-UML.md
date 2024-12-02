@@ -168,7 +168,7 @@ Please find the uml `.uxf` file [here](https://github.com/CMPUT301F24syzygy/syzy
 |Knows which activities are available to the user based on the permissions of the user|DatabaseHandler
 |Can retrieve the current geolocation of the user|All Fragments
 |Knows which fragment was last viewed|SignupActivity
-|Knows which fragment is currently viewed|
+|Knows which fragment is currently viewed|SyzygyActivity
 |Knows which fragment's should be available on the navigation bar based on the activity|
 |Updates the navigation bar with the available buttons|
 |Updates the buttons with a selected overlay if the corresponding fragment or sub-fragment is selected|
@@ -188,50 +188,53 @@ Please find the uml `.uxf` file [here](https://github.com/CMPUT301F24syzygy/syzy
 ### SignupActivity
 |Responsibilities|Collaborators|
 |--|--|
-|Knows if there is a user account association with the device|UserProfileEdit
-|Handles the sign-up fragment if an account is not associated|NavigationBar
+|Knows if there is a user account association with the device|SyzygyApplication
+|Handles the sign-up fragment if an account is not associated|SyzygyActivity
 
 
 ### EntrantActivity
 |Responsibilities|Collaborators|
 |--|--|
-|Handles the fragments related to signing-up to events|UserProfile
-|Handles the fragments related to the user profile|UserProfileEdit
-|Handles the fragments related to the user's notifications|EventProfile
-|Knows which fragment is currently active|MyNotifications
-|Can switch between fragments|MyEntrantEvents
-||FacilityProfile
-||QRScan
-||NavigationBar
+|Handles the fragments related to signing-up to events|SyzygyApplication
+|Handles the fragments related to the user profile|SyzygyActivity
+|Handles the fragments related to the user's notifications|EntrantProfileFragment
+|Knows which fragment is currently active|EntrantNotificationsFragment
+|Can switch between fragments|EntrantFacilityPageFragment
+||EntrantEventsFragment
+||EntrantEventPageFragment
+||EntrantEditProfileFragment
+||SignupFacilitySecondaryFragment
+||EntrantQrFragment
 
 
 ### OrganizerActivity
 |Responsibilities|Collaborators|
 |--|--|
-|Handles the fragments related to creating and modifying events|UserProfile
-|Handles the fragments related to a facility's profile|FacilityProfile
-|Knows which fragment is currently active|FacilityProfileEdit
-|Can switch between fragments|EventProfile
-||EventProfileEdit
-||SendNotification
-||MyFacilityEvents
-||NavigationBar
+|Handles the fragments related to creating and modifying events|SyzygyApplication
+|Handles the fragments related to a facility's profile|SyzygyActivity
+|Knows which fragment is currently active|OrganizerFacilityFragment
+|Can switch between fragments|OrganizerEventsFragment
+||OrganizerEditFacilityFragment
+||OrganizerCreateEventFragment
+||OrganizerEventFragment
 
 ### AdminActivity
 |Responsibilities|Collaborators|
 |--|--|
-|Handles the fragments related to browsing and deleting user profiles|UserProfile
-|Handles the fragments related to browsing and deleting events|FacilityProfile
-|Handles the fragments related to browsing and deleting facilities|EventProfile
-|Handles fragments which warn the user when they try to delete an item|ProfileBrowse
-|Knows which fragment is currently active|EventBrowse
-|Can switch between fragments|ImageBrowse
-||NavigationBar
+|Handles the fragments related to browsing and deleting user profiles|SyzygyApplication
+|Handles the fragments related to browsing and deleting events|SyzygyActivity
+|Handles the fragments related to browsing and deleting facilities|AdminProfilesFragment
+|Handles fragments which warn the user when they try to delete an item|AdminProfileFragment
+|Knows which fragment is currently active|AdminEventsFragment
+|Can switch between fragments|AdminEventFragment
+||AdminFacilityFragment
+||AdminImagesFragment
 
 ### InitActivity
 |Responsibilities|Collaborators|
 |--|--|
-|Displays the loading bar upon initialization of the app|
+|Displays the loading bar upon initialization of the app|SyzygyApplication
+||SyzygyActivity
 
 ### QrCaptureActivity
 |Responsibilities|Collaborators|
