@@ -2,14 +2,14 @@
 
 Our app comprises of three different activities: Entrant, Organizer, and Admin. A user can navigate between these activities by clicking on their profile icon in the top right corner. Each activity will be given a unique icon (The user profile for Entrant, the facility profile for Organizer, and a user for Admin), the button to access the menu will change to the active activity's icon.
 
-<img width="351" alt="Screen Shot 2024-10-15 at 3 12 01 PM" src="https://github.com/user-attachments/assets/955752d0-5461-4c8d-a649-c1798c075676">
+<img width="351" alt="Screen Shot 2024-10-15 at 3 12 01 PM" src="https://github.com/user-attachments/assets/4966f03d-618a-4329-b6c3-76d6198b7da2">
 
 
 In the presented menu, user will only see the activities that are available to them. Of default, all users can see the Entrant activity. Users can then create a facility (using the option in the menu) to get access to the Organizer activity. Additionally, users with hardcoded admin privileges will get access to the Admin activity.
 
 |Only Entrant|Only Entrant and Organizer|Only Entrant and Admin|All Activities|
 |--|--|--|--|
-|<img width="353" alt="1 z-changeacc" src="https://github.com/user-attachments/assets/955752d0-5461-4c8d-a649-c1798c075676">|<img width="350" alt="c" src="https://github.com/user-attachments/assets/4901b3d0-62f6-481e-b071-2844f14bce6b">|<img width="351" alt="Screen Shot 2024-10-15 at 3 12 01 PM" src="https://github.com/user-attachments/assets/8a043a3a-5fc1-4c3c-ba67-f754bd960e48">|<img width="351" alt="Screen Shot 2024-10-15 at 3 12 01 PM" src="https://github.com/user-attachments/assets/aa5cc357-0742-4eed-9d12-5c9d5f1db936">|
+|<img width="353" alt="1 z-changeacc" src="https://github.com/user-attachments/assets/4966f03d-618a-4329-b6c3-76d6198b7da2">|<img width="350" alt="c" src="https://github.com/user-attachments/assets/c7d7da85-fffe-4744-9ab6-830762b8ce07">|<img width="351" alt="Screen Shot 2024-10-15 at 3 12 01 PM" src="https://github.com/user-attachments/assets/8a043a3a-5fc1-4c3c-ba67-f754bd960e48">|<img width="351" alt="Screen Shot 2024-10-15 at 3 12 01 PM" src="https://github.com/user-attachments/assets/aa5cc357-0742-4eed-9d12-5c9d5f1db936">|
 
 ## Gaining Permissions
 
@@ -21,7 +21,7 @@ To access the entrant activity, the user just needs to create an account. Any us
 
 To access the organization activity, the user must create a facility. To do this the user must click on their profile in the top right and then click on `Add Facility`. This will direct the user to the Create Facility tab.
 
-<img width="353" alt="1 z-changeacc" src="https://github.com/user-attachments/assets/955752d0-5461-4c8d-a649-c1798c075676">
+<img width="353" alt="1 z-changeacc" src="https://github.com/user-attachments/assets/4966f03d-618a-4329-b6c3-76d6198b7da2">
 <img width="350" alt="a" src="https://github.com/user-attachments/assets/7c7360b4-8be4-4b96-8f6c-0ab20a429e6f">
 
 Upon filling out the fields and clicking save, the user will be directed to the [Organization Facility Profile](#facility-profile). Their activity menu will then have the organization activity available under the facility's name.
