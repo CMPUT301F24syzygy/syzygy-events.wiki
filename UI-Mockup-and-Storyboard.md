@@ -144,7 +144,12 @@ All changes will be automatically applied to the database. For changes that need
 
 <img width="1450" alt="Screen Shot 2024-10-15 at 2 39 49 PM" src="https://github.com/user-attachments/assets/2c01e7df-3754-4294-b3df-00ed3edc9b49">
 
-## Organization
+## Organizer
+<img width="1442" alt="Screen Shot 2024-10-15 at 3 52 08 PM" src="https://github.com/user-attachments/assets/56e26163-a418-47cc-a3fc-3e5748b5ed5a">
+<img width="1442" alt="Screen Shot 2024-10-15 at 3 51 53 PM" src="https://github.com/user-attachments/assets/8f99a4f3-1994-4f94-92a4-e1b7ff673b59">
+<img width="1442" alt="Screen Shot 2024-10-15 at 3 51 46 PM" src="https://github.com/user-attachments/assets/37c7a724-d1f4-4017-86c8-776a27f1185b">
+<img width="1458" alt="Screen Shot 2024-10-15 at 3 51 38 PM" src="https://github.com/user-attachments/assets/5fb56202-1d3b-4dbf-af24-4e139a0e9af7">
+
 
 ### 02.01.01
 
@@ -243,6 +248,10 @@ All changes will be automatically applied to the database. For changes that need
 # Figma
 Click [here](https://www.figma.com/design/VtjTDRCn1otyKSfJV09kM4/301-Mock-up?node-id=69-4244&node-type=canvas&t=WCBl0fdj5JUX0rBZ-0) to access the editable version of the figma. This version contains the proposed Storyboard and layout of the project. Actions are defined between buttons, so use actions to see how navigation occurs between different layouts. All content is contained in the "No Login" file.
 
-For the non-editable version, click [here](https://www.figma.com/proto/VtjTDRCn1otyKSfJV09kM4/301-Mock-up?node-id=69-4244&t=7QlETzdarHQzRKIW-1).
+For the non-editable version, Click [here](https://www.figma.com/proto/VtjTDRCn1otyKSfJV09kM4/301-Mock-up?node-id=69-4244&t=7QlETzdarHQzRKIW-1).
+
+
+![Screenshot_20241202_152430](https://github.com/user-attachments/assets/4966f03d-618a-4329-b6c3-76d6198b7da2)
+![Screenshot_20241202_152535](https://github.com/user-attachments/assets/c7d7da85-fffe-4744-9ab6-830762b8ce07)
 
 
