@@ -1,6 +1,6 @@
 # UML
 
-Please find the uml `.uxf` file [here](https://github.com/CMPUT301F24syzygy/syzygy-events/blob/main/doc/uml.uxf)
+Please find the uml `.uxf` file [here](https://github.com/CMPUT301F24syzygy/syzygy-events/blob/main/docs/uml.uxf)
 
 ![image](https://github.com/user-attachments/assets/54761f94-b87b-44f8-a891-7c59e584ffb8)
 
